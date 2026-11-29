@@ -4,14 +4,13 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <title>Infinito 3D — Editor de Animações Matemáticas (v5.3)</title>
-  <meta name="theme-color" content="#0f0f10" />
+  <meta name="theme-color" content="#0b1014" />
   <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-  <link rel="manifest" href="./manifest.webmanifest" />
-  <link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png" />
-  <link rel="apple-touch-icon" href="./icon-192.png" />
-  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" type="image/png" href="icon-192.png" />
+  <link rel="apple-touch-icon" href="icon-192.png" />
+  <style id="tailwind-inline">*,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/*! tailwindcss v3.4.19 | MIT License | https://tailwindcss.com*/*,:after,:before{box-sizing:border-box;border:0 solid #e5e7eb}:after,:before{--tw-content:""}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:ui-sans-serif,system-ui,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border-width:0}.pointer-events-none{pointer-events:none}.pointer-events-auto{pointer-events:auto}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.inset-0{inset:0}.inset-x-0{left:0;right:0}.-bottom-3\.5{bottom:-.875rem}.-left-3\.5{left:-.875rem}.-right-3\.5{right:-.875rem}.-top-3\.5{top:-.875rem}.bottom-0{bottom:0}.bottom-0\.5{bottom:.125rem}.left-0{left:0}.left-1\/2{left:50%}.right-0{right:0}.right-3{right:.75rem}.top-0{top:0}.top-1\/2{top:50%}.top-14{top:3.5rem}.top-2{top:.5rem}.top-5{top:1.25rem}.z-10{z-index:10}.z-20{z-index:20}.z-30{z-index:30}.z-40{z-index:40}.z-50{z-index:50}.z-\[60\]{z-index:60}.col-span-5{grid-column:span 5/span 5}.col-span-7{grid-column:span 7/span 7}.mx-auto{margin-left:auto;margin-right:auto}.my-1{margin-top:.25rem;margin-bottom:.25rem}.my-2\.5{margin-top:.625rem;margin-bottom:.625rem}.my-3{margin-top:.75rem;margin-bottom:.75rem}.mb-0\.5{margin-bottom:.125rem}.mb-1{margin-bottom:.25rem}.mb-1\.5{margin-bottom:.375rem}.mb-2{margin-bottom:.5rem}.mb-2\.5{margin-bottom:.625rem}.mb-3{margin-bottom:.75rem}.ml-1{margin-left:.25rem}.ml-2{margin-left:.5rem}.ml-auto{margin-left:auto}.mt-0\.5{margin-top:.125rem}.mt-1{margin-top:.25rem}.mt-1\.5{margin-top:.375rem}.mt-2{margin-top:.5rem}.mt-3{margin-top:.75rem}.mt-4{margin-top:1rem}.line-clamp-2{overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2}.block{display:block}.inline-block{display:inline-block}.flex{display:flex}.grid{display:grid}.hidden{display:none}.h-1{height:.25rem}.h-10{height:2.5rem}.h-11{height:2.75rem}.h-12{height:3rem}.h-14{height:3.5rem}.h-16{height:4rem}.h-2{height:.5rem}.h-3{height:.75rem}.h-3\.5{height:.875rem}.h-4{height:1rem}.h-44{height:11rem}.h-5{height:1.25rem}.h-6{height:1.5rem}.h-7{height:1.75rem}.h-8{height:2rem}.h-9{height:2.25rem}.h-\[100dvh\]{height:100dvh}.h-\[1px\]{height:1px}.h-full{height:100%}.max-h-48{max-height:12rem}.min-h-0{min-height:0}.min-h-\[16px\]{min-height:16px}.min-h-full{min-height:100%}.w-1{width:.25rem}.w-10{width:2.5rem}.w-11{width:2.75rem}.w-16{width:4rem}.w-2{width:.5rem}.w-2\.5{width:.625rem}.w-20{width:5rem}.w-28{width:7rem}.w-3{width:.75rem}.w-3\.5{width:.875rem}.w-4{width:1rem}.w-5{width:1.25rem}.w-6{width:1.5rem}.w-7{width:1.75rem}.w-72{width:18rem}.w-8{width:2rem}.w-9{width:2.25rem}.w-\[1\.5px\]{width:1.5px}.w-\[1px\]{width:1px}.w-\[2px\]{width:2px}.w-full{width:100%}.w-screen{width:100vw}.min-w-0{min-width:0}.min-w-\[34px\]{min-width:34px}.min-w-\[38px\]{min-width:38px}.max-w-\[140px\]{max-width:140px}.max-w-\[40px\]{max-width:40px}.max-w-\[85\%\]{max-width:85%}.max-w-full{max-width:100%}.max-w-lg{max-width:32rem}.max-w-md{max-width:28rem}.max-w-sm{max-width:24rem}.max-w-xs{max-width:20rem}.flex-1{flex:1 1 0%}.shrink{flex-shrink:1}.shrink-0{flex-shrink:0}.-translate-x-1\/2{--tw-translate-x:-50%}.-translate-x-1\/2,.-translate-x-\[112px\]{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.-translate-x-\[112px\]{--tw-translate-x:-112px}.-translate-y-1\/2{--tw-translate-y:-50%}.-translate-y-1\/2,.translate-x-0\.5{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.translate-x-0\.5{--tw-translate-x:0.125rem}.transform{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.cursor-ew-resize{cursor:ew-resize}.cursor-grab{cursor:grab}.cursor-nwse-resize{cursor:nwse-resize}.cursor-pointer{cursor:pointer}.select-none{-webkit-user-select:none;-moz-user-select:none;user-select:none}.resize-none{resize:none}.resize{resize:both}.grid-cols-12{grid-template-columns:repeat(12,minmax(0,1fr))}.grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}.grid-cols-5{grid-template-columns:repeat(5,minmax(0,1fr))}.grid-cols-7{grid-template-columns:repeat(7,minmax(0,1fr))}.grid-cols-9{grid-template-columns:repeat(9,minmax(0,1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-center{align-items:center}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-0\.5{gap:.125rem}.gap-1{gap:.25rem}.gap-1\.5{gap:.375rem}.gap-2{gap:.5rem}.gap-2\.5{gap:.625rem}.gap-3{gap:.75rem}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.overflow-y-auto{overflow-y:auto}.truncate{overflow:hidden;text-overflow:ellipsis}.truncate,.whitespace-nowrap{white-space:nowrap}.rounded{border-radius:.25rem}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:.5rem}.rounded-md{border-radius:.375rem}.rounded-none{border-radius:0}.rounded-sm{border-radius:.125rem}.rounded-xl{border-radius:.75rem}.rounded-t-2xl{border-top-left-radius:1rem;border-top-right-radius:1rem}.border{border-width:1px}.border-0{border-width:0}.border-2{border-width:2px}.border-\[1\.5px\]{border-width:1.5px}.border-b{border-bottom-width:1px}.border-r{border-right-width:1px}.border-t{border-top-width:1px}.border-dashed{border-style:dashed}.border-\[\#ff385c\]{--tw-border-opacity:1;border-color:rgb(255 56 92/var(--tw-border-opacity,1))}.border-amber-300\/40{border-color:rgba(252,211,77,.4)}.border-amber-400{--tw-border-opacity:1;border-color:rgb(251 191 36/var(--tw-border-opacity,1))}.border-amber-400\/25{border-color:rgba(251,191,36,.25)}.border-amber-400\/30{border-color:rgba(251,191,36,.3)}.border-amber-400\/40{border-color:rgba(251,191,36,.4)}.border-amber-400\/50{border-color:rgba(251,191,36,.5)}.border-amber-400\/70{border-color:rgba(251,191,36,.7)}.border-black\/30{border-color:rgba(0,0,0,.3)}.border-blue-400{--tw-border-opacity:1;border-color:rgb(96 165 250/var(--tw-border-opacity,1))}.border-cyan-400{--tw-border-opacity:1;border-color:rgb(34 211 238/var(--tw-border-opacity,1))}.border-cyan-400\/25{border-color:rgba(34,211,238,.25)}.border-cyan-400\/30{border-color:rgba(34,211,238,.3)}.border-cyan-400\/70{border-color:rgba(34,211,238,.7)}.border-emerald-500\/40{border-color:rgba(16,185,129,.4)}.border-purple-300\/40{border-color:rgba(216,180,254,.4)}.border-rose-300\/40{border-color:rgba(253,164,175,.4)}.border-rose-400\/40{border-color:rgba(251,113,133,.4)}.border-rose-500\/30{border-color:rgba(244,63,94,.3)}.border-sky-300\/40{border-color:rgba(125,211,252,.4)}.border-white{--tw-border-opacity:1;border-color:rgb(255 255 255/var(--tw-border-opacity,1))}.border-white\/10{border-color:hsla(0,0%,100%,.1)}.border-white\/15{border-color:hsla(0,0%,100%,.15)}.border-white\/20{border-color:hsla(0,0%,100%,.2)}.border-white\/25{border-color:hsla(0,0%,100%,.25)}.border-white\/30{border-color:hsla(0,0%,100%,.3)}.border-white\/40{border-color:hsla(0,0%,100%,.4)}.border-white\/90{border-color:hsla(0,0%,100%,.9)}.border-white\/\[0\.06\]{border-color:hsla(0,0%,100%,.06)}.border-white\/\[0\.07\]{border-color:hsla(0,0%,100%,.07)}.border-white\/\[0\.08\]{border-color:hsla(0,0%,100%,.08)}.bg-\[\#0a0a0c\]{--tw-bg-opacity:1;background-color:rgb(10 10 12/var(--tw-bg-opacity,1))}.bg-\[\#0b1f18\]{--tw-bg-opacity:1;background-color:rgb(11 31 24/var(--tw-bg-opacity,1))}.bg-\[\#0d1726\]{--tw-bg-opacity:1;background-color:rgb(13 23 38/var(--tw-bg-opacity,1))}.bg-\[\#0e0e11\]{--tw-bg-opacity:1;background-color:rgb(14 14 17/var(--tw-bg-opacity,1))}.bg-\[\#0f0f10\]{--tw-bg-opacity:1;background-color:rgb(15 15 16/var(--tw-bg-opacity,1))}.bg-\[\#111417\]{--tw-bg-opacity:1;background-color:rgb(17 20 23/var(--tw-bg-opacity,1))}.bg-\[\#121214\]{--tw-bg-opacity:1;background-color:rgb(18 18 20/var(--tw-bg-opacity,1))}.bg-\[\#141416\]{--tw-bg-opacity:1;background-color:rgb(20 20 22/var(--tw-bg-opacity,1))}.bg-\[\#141416\]\/95{background-color:rgba(20,20,22,.95)}.bg-\[\#161619\]{--tw-bg-opacity:1;background-color:rgb(22 22 25/var(--tw-bg-opacity,1))}.bg-\[\#17171c\]{--tw-bg-opacity:1;background-color:rgb(23 23 28/var(--tw-bg-opacity,1))}.bg-\[\#18181b\]{--tw-bg-opacity:1;background-color:rgb(24 24 27/var(--tw-bg-opacity,1))}.bg-\[\#18181c\]{--tw-bg-opacity:1;background-color:rgb(24 24 28/var(--tw-bg-opacity,1))}.bg-\[\#1a1a20\]{--tw-bg-opacity:1;background-color:rgb(26 26 32/var(--tw-bg-opacity,1))}.bg-\[\#1b1b1f\]{--tw-bg-opacity:1;background-color:rgb(27 27 31/var(--tw-bg-opacity,1))}.bg-\[\#1e1e24\]{--tw-bg-opacity:1;background-color:rgb(30 30 36/var(--tw-bg-opacity,1))}.bg-\[\#1f1f26\]{--tw-bg-opacity:1;background-color:rgb(31 31 38/var(--tw-bg-opacity,1))}.bg-\[\#222228\]{--tw-bg-opacity:1;background-color:rgb(34 34 40/var(--tw-bg-opacity,1))}.bg-\[\#23232b\]{--tw-bg-opacity:1;background-color:rgb(35 35 43/var(--tw-bg-opacity,1))}.bg-\[\#24242c\]{--tw-bg-opacity:1;background-color:rgb(36 36 44/var(--tw-bg-opacity,1))}.bg-\[\#25252d\]{--tw-bg-opacity:1;background-color:rgb(37 37 45/var(--tw-bg-opacity,1))}.bg-\[\#272730\]{--tw-bg-opacity:1;background-color:rgb(39 39 48/var(--tw-bg-opacity,1))}.bg-\[\#2dd4bf\]{--tw-bg-opacity:1;background-color:rgb(45 212 191/var(--tw-bg-opacity,1))}.bg-\[\#38bdf8\]{--tw-bg-opacity:1;background-color:rgb(56 189 248/var(--tw-bg-opacity,1))}.bg-\[\#4ade80\]{--tw-bg-opacity:1;background-color:rgb(74 222 128/var(--tw-bg-opacity,1))}.bg-\[\#c084fc\]{--tw-bg-opacity:1;background-color:rgb(192 132 252/var(--tw-bg-opacity,1))}.bg-\[\#f4f4f6\]{--tw-bg-opacity:1;background-color:rgb(244 244 246/var(--tw-bg-opacity,1))}.bg-\[\#f59e0b\]{--tw-bg-opacity:1;background-color:rgb(245 158 11/var(--tw-bg-opacity,1))}.bg-\[\#f8fafc\]{--tw-bg-opacity:1;background-color:rgb(248 250 252/var(--tw-bg-opacity,1))}.bg-\[\#f97316\]{--tw-bg-opacity:1;background-color:rgb(249 115 22/var(--tw-bg-opacity,1))}.bg-\[\#fb7185\]{--tw-bg-opacity:1;background-color:rgb(251 113 133/var(--tw-bg-opacity,1))}.bg-\[\#fde047\]{--tw-bg-opacity:1;background-color:rgb(253 224 71/var(--tw-bg-opacity,1))}.bg-\[\#ff385c\]{--tw-bg-opacity:1;background-color:rgb(255 56 92/var(--tw-bg-opacity,1))}.bg-\[\#ff3b30\]{--tw-bg-opacity:1;background-color:rgb(255 59 48/var(--tw-bg-opacity,1))}.bg-amber-300{--tw-bg-opacity:1;background-color:rgb(252 211 77/var(--tw-bg-opacity,1))}.bg-amber-400{--tw-bg-opacity:1;background-color:rgb(251 191 36/var(--tw-bg-opacity,1))}.bg-amber-400\/10{background-color:rgba(251,191,36,.1)}.bg-amber-400\/15{background-color:rgba(251,191,36,.15)}.bg-amber-400\/75{background-color:rgba(251,191,36,.75)}.bg-amber-600\/85{background-color:rgba(217,119,6,.85)}.bg-black\/25{background-color:rgba(0,0,0,.25)}.bg-black\/45{background-color:rgba(0,0,0,.45)}.bg-black\/50{background-color:rgba(0,0,0,.5)}.bg-black\/70{background-color:rgba(0,0,0,.7)}.bg-black\/75{background-color:rgba(0,0,0,.75)}.bg-black\/85{background-color:rgba(0,0,0,.85)}.bg-blue-500\/15{background-color:rgba(59,130,246,.15)}.bg-cyan-400\/10{background-color:rgba(34,211,238,.1)}.bg-cyan-400\/15{background-color:rgba(34,211,238,.15)}.bg-emerald-950\/80{background-color:rgba(2,44,34,.8)}.bg-purple-600\/85{background-color:rgba(147,51,234,.85)}.bg-rose-500\/15{background-color:rgba(244,63,94,.15)}.bg-rose-600\/85{background-color:rgba(225,29,72,.85)}.bg-sky-600\/85{background-color:rgba(2,132,199,.85)}.bg-transparent{background-color:transparent}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.bg-white\/10{background-color:hsla(0,0%,100%,.1)}.bg-white\/15{background-color:hsla(0,0%,100%,.15)}.bg-white\/5{background-color:hsla(0,0%,100%,.05)}.bg-white\/95{background-color:hsla(0,0%,100%,.95)}.p-0\.5{padding:.125rem}.p-2{padding:.5rem}.p-2\.5{padding:.625rem}.p-3{padding:.75rem}.p-4{padding:1rem}.px-0\.5{padding-left:.125rem;padding-right:.125rem}.px-1{padding-left:.25rem;padding-right:.25rem}.px-1\.5{padding-left:.375rem;padding-right:.375rem}.px-2{padding-left:.5rem;padding-right:.5rem}.px-2\.5{padding-left:.625rem;padding-right:.625rem}.px-3{padding-left:.75rem;padding-right:.75rem}.px-3\.5{padding-left:.875rem;padding-right:.875rem}.px-4{padding-left:1rem;padding-right:1rem}.py-0\.5{padding-top:.125rem;padding-bottom:.125rem}.py-1{padding-top:.25rem;padding-bottom:.25rem}.py-1\.5{padding-top:.375rem;padding-bottom:.375rem}.py-2{padding-top:.5rem;padding-bottom:.5rem}.py-2\.5{padding-top:.625rem;padding-bottom:.625rem}.pb-0\.5{padding-bottom:.125rem}.pb-2{padding-bottom:.5rem}.pb-2\.5{padding-bottom:.625rem}.pr-0\.5{padding-right:.125rem}.pr-2{padding-right:.5rem}.pt-0\.5{padding-top:.125rem}.pt-2\.5{padding-top:.625rem}.text-left{text-align:left}.text-center{text-align:center}.text-right{text-align:right}.text-2xl{font-size:1.5rem;line-height:2rem}.text-\[10\.5px\]{font-size:10.5px}.text-\[10px\]{font-size:10px}.text-\[11px\]{font-size:11px}.text-\[7px\]{font-size:7px}.text-\[8\.5px\]{font-size:8.5px}.text-\[8px\]{font-size:8px}.text-\[9\.5px\]{font-size:9.5px}.text-\[9px\]{font-size:9px}.text-base{font-size:1rem;line-height:1.5rem}.text-sm{font-size:.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:.75rem;line-height:1rem}.font-bold{font-weight:700}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-none{line-height:1}.leading-snug{line-height:1.375}.leading-tight{line-height:1.25}.tracking-tight{letter-spacing:-.025em}.tracking-wider{letter-spacing:.05em}.text-amber-200{--tw-text-opacity:1;color:rgb(253 230 138/var(--tw-text-opacity,1))}.text-amber-300{--tw-text-opacity:1;color:rgb(252 211 77/var(--tw-text-opacity,1))}.text-amber-400{--tw-text-opacity:1;color:rgb(251 191 36/var(--tw-text-opacity,1))}.text-black{--tw-text-opacity:1;color:rgb(0 0 0/var(--tw-text-opacity,1))}.text-blue-400{--tw-text-opacity:1;color:rgb(96 165 250/var(--tw-text-opacity,1))}.text-cyan-200{--tw-text-opacity:1;color:rgb(165 243 252/var(--tw-text-opacity,1))}.text-cyan-300{--tw-text-opacity:1;color:rgb(103 232 249/var(--tw-text-opacity,1))}.text-emerald-200\/70{color:rgba(167,243,208,.7)}.text-emerald-300{--tw-text-opacity:1;color:rgb(110 231 183/var(--tw-text-opacity,1))}.text-rose-200{--tw-text-opacity:1;color:rgb(254 205 211/var(--tw-text-opacity,1))}.text-rose-300{--tw-text-opacity:1;color:rgb(253 164 175/var(--tw-text-opacity,1))}.text-rose-400{--tw-text-opacity:1;color:rgb(251 113 133/var(--tw-text-opacity,1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.text-white\/80{color:hsla(0,0%,100%,.8)}.text-zinc-100{--tw-text-opacity:1;color:rgb(244 244 245/var(--tw-text-opacity,1))}.text-zinc-200{--tw-text-opacity:1;color:rgb(228 228 231/var(--tw-text-opacity,1))}.text-zinc-300{--tw-text-opacity:1;color:rgb(212 212 216/var(--tw-text-opacity,1))}.text-zinc-400{--tw-text-opacity:1;color:rgb(161 161 170/var(--tw-text-opacity,1))}.text-zinc-600{--tw-text-opacity:1;color:rgb(82 82 91/var(--tw-text-opacity,1))}.text-zinc-900{--tw-text-opacity:1;color:rgb(24 24 27/var(--tw-text-opacity,1))}.underline{text-decoration-line:underline}.accent-amber-400{accent-color:#fbbf24}.opacity-75{opacity:.75}.opacity-85{opacity:.85}.shadow{--tw-shadow:0 1px 3px 0 rgba(0,0,0,.1),0 1px 2px -1px rgba(0,0,0,.1);--tw-shadow-colored:0 1px 3px 0 var(--tw-shadow-color),0 1px 2px -1px var(--tw-shadow-color)}.shadow,.shadow-2xl{box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgba(0,0,0,.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color)}.shadow-\[0_-20px_50px_rgba\(0\2c 0\2c 0\2c 0\.9\)\]{--tw-shadow:0 -20px 50px rgba(0,0,0,.9);--tw-shadow-colored:0 -20px 50px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-\[0_0_0_1px_\#22d3ee\]{--tw-shadow:0 0 0 1px #22d3ee;--tw-shadow-colored:0 0 0 1px var(--tw-shadow-color)}.shadow-\[0_0_0_1px_\#22d3ee\],.shadow-\[0_0_0_1px_rgba\(0\2c 0\2c 0\2c 0\.6\)\]{box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-\[0_0_0_1px_rgba\(0\2c 0\2c 0\2c 0\.6\)\]{--tw-shadow:0 0 0 1px rgba(0,0,0,.6);--tw-shadow-colored:0 0 0 1px var(--tw-shadow-color)}.shadow-\[0_0_0_1px_rgba\(0\2c 0\2c 0\2c 0\.65\)\]{--tw-shadow:0 0 0 1px rgba(0,0,0,.65);--tw-shadow-colored:0 0 0 1px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-\[0_0_12px_rgba\(253\2c 224\2c 71\2c 0\.95\)\]{--tw-shadow:0 0 12px rgba(253,224,71,.95);--tw-shadow-colored:0 0 12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-\[0_0_8px_rgba\(255\2c 59\2c 48\2c 0\.75\)\]{--tw-shadow:0 0 8px rgba(255,59,48,.75);--tw-shadow-colored:0 0 8px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-\[0_18px_50px_rgba\(0\2c 0\2c 0\2c 0\.85\)\]{--tw-shadow:0 18px 50px rgba(0,0,0,.85);--tw-shadow-colored:0 18px 50px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-\[0_2px_8px_rgba\(255\2c 59\2c 48\2c 0\.85\)\]{--tw-shadow:0 2px 8px rgba(255,59,48,.85);--tw-shadow-colored:0 2px 8px var(--tw-shadow-color)}.shadow-\[0_2px_8px_rgba\(255\2c 59\2c 48\2c 0\.85\)\],.shadow-lg{box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgba(0,0,0,.1),0 4px 6px -4px rgba(0,0,0,.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color),0 4px 6px -4px var(--tw-shadow-color)}.shadow-md{--tw-shadow:0 4px 6px -1px rgba(0,0,0,.1),0 2px 4px -2px rgba(0,0,0,.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color),0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-\[\#ff385c\]\/20{--tw-shadow-color:rgba(255,56,92,.2);--tw-shadow:var(--tw-shadow-colored)}.shadow-\[\#ff385c\]\/25{--tw-shadow-color:rgba(255,56,92,.25);--tw-shadow:var(--tw-shadow-colored)}.shadow-\[\#ff385c\]\/30{--tw-shadow-color:rgba(255,56,92,.3);--tw-shadow:var(--tw-shadow-colored)}.outline{outline-style:solid}.ring{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(3px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0 0 #0000)}.drop-shadow-\[0_1px_2px_rgba\(0\2c 0\2c 0\2c 0\.95\)\]{--tw-drop-shadow:drop-shadow(0 1px 2px rgba(0,0,0,.95))}.drop-shadow-\[0_1px_2px_rgba\(0\2c 0\2c 0\2c 0\.95\)\],.filter{filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.backdrop-blur-md{--tw-backdrop-blur:blur(12px)}.backdrop-blur-md,.backdrop-blur-sm{-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px)}.transition{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,-webkit-backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter,-webkit-backdrop-filter;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-colors{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.ease-out{transition-timing-function:cubic-bezier(0,0,.2,1)}.hover\:scale-110:hover{--tw-scale-x:1.1;--tw-scale-y:1.1;transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.hover\:border-amber-400:hover{--tw-border-opacity:1;border-color:rgb(251 191 36/var(--tw-border-opacity,1))}.hover\:border-amber-400\/60:hover{border-color:rgba(251,191,36,.6)}.hover\:border-white\/25:hover{border-color:hsla(0,0%,100%,.25)}.hover\:border-white\/30:hover{border-color:hsla(0,0%,100%,.3)}.hover\:bg-\[\#222228\]:hover{--tw-bg-opacity:1;background-color:rgb(34 34 40/var(--tw-bg-opacity,1))}.hover\:bg-\[\#24242a\]:hover{--tw-bg-opacity:1;background-color:rgb(36 36 42/var(--tw-bg-opacity,1))}.hover\:bg-\[\#25252e\]:hover{--tw-bg-opacity:1;background-color:rgb(37 37 46/var(--tw-bg-opacity,1))}.hover\:bg-\[\#272730\]:hover{--tw-bg-opacity:1;background-color:rgb(39 39 48/var(--tw-bg-opacity,1))}.hover\:bg-\[\#ff5272\]:hover{--tw-bg-opacity:1;background-color:rgb(255 82 114/var(--tw-bg-opacity,1))}.hover\:bg-amber-300:hover{--tw-bg-opacity:1;background-color:rgb(252 211 77/var(--tw-bg-opacity,1))}.hover\:bg-amber-400\/10:hover{background-color:rgba(251,191,36,.1)}.hover\:bg-amber-400\/20:hover{background-color:rgba(251,191,36,.2)}.hover\:bg-amber-400\/25:hover{background-color:rgba(251,191,36,.25)}.hover\:bg-rose-500\/10:hover{background-color:rgba(244,63,94,.1)}.hover\:bg-rose-500\/20:hover{background-color:rgba(244,63,94,.2)}.hover\:bg-rose-500\/25:hover{background-color:rgba(244,63,94,.25)}.hover\:bg-rose-600:hover{--tw-bg-opacity:1;background-color:rgb(225 29 72/var(--tw-bg-opacity,1))}.hover\:bg-white\/10:hover{background-color:hsla(0,0%,100%,.1)}.hover\:bg-white\/15:hover{background-color:hsla(0,0%,100%,.15)}.hover\:bg-white\/\[0\.06\]:hover{background-color:hsla(0,0%,100%,.06)}.hover\:bg-zinc-200:hover{--tw-bg-opacity:1;background-color:rgb(228 228 231/var(--tw-bg-opacity,1))}.hover\:bg-zinc-700:hover{--tw-bg-opacity:1;background-color:rgb(63 63 70/var(--tw-bg-opacity,1))}.hover\:text-amber-200:hover{--tw-text-opacity:1;color:rgb(253 230 138/var(--tw-text-opacity,1))}.hover\:text-rose-200:hover{--tw-text-opacity:1;color:rgb(254 205 211/var(--tw-text-opacity,1))}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.hover\:brightness-110:hover{--tw-brightness:brightness(1.1);filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.focus\:border-amber-400:focus{--tw-border-opacity:1;border-color:rgb(251 191 36/var(--tw-border-opacity,1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.active\:scale-90:active{--tw-scale-x:.9;--tw-scale-y:.9}.active\:scale-90:active,.active\:scale-95:active{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.active\:scale-95:active{--tw-scale-x:.95;--tw-scale-y:.95}.active\:cursor-grabbing:active{cursor:grabbing}.group:hover .group-hover\:border-white\/30{border-color:hsla(0,0%,100%,.3)}@media (min-width:420px){.min-\[420px\]\:inline{display:inline}}@media (min-width:640px){.sm\:right-24{right:6rem}.sm\:inline-block{display:inline-block}.sm\:inline{display:inline}.sm\:h-48{height:12rem}.sm\:h-5{height:1.25rem}.sm\:w-5{width:1.25rem}.sm\:gap-1{gap:.25rem}.sm\:gap-1\.5{gap:.375rem}.sm\:gap-2{gap:.5rem}.sm\:px-3{padding-left:.75rem;padding-right:.75rem}.sm\:px-4{padding-left:1rem;padding-right:1rem}.sm\:text-\[10px\]{font-size:10px}.sm\:text-sm{font-size:.875rem;line-height:1.25rem}.sm\:text-xs{font-size:.75rem;line-height:1rem}}@media (min-width:768px){.md\:block{display:block}.md\:inline{display:inline}.md\:flex{display:flex}}</style>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -590,6 +589,7 @@
           <button data-shape-cat="geometria" class="shape-cat-tab px-2.5 py-1 rounded-lg text-xs font-semibold bg-white/15 text-white">Geometria</button>
           <button data-shape-cat="setas" class="shape-cat-tab px-2.5 py-1 rounded-lg text-xs font-semibold text-zinc-400 hover:text-white">Setas</button>
           <button data-shape-cat="tracos" class="shape-cat-tab px-2.5 py-1 rounded-lg text-xs font-semibold text-zinc-400 hover:text-white">Traços & Eixos</button>
+          <button data-shape-cat="desenhos" class="shape-cat-tab px-2.5 py-1 rounded-lg text-xs font-semibold text-zinc-400 hover:text-white">Desenhos</button>
         </div>
         <button id="btnCloseShapesLibrary" class="px-3 py-1 rounded-lg bg-[#ff385c] text-white text-xs font-semibold">Fechar</button>
       </div>
@@ -754,12 +754,38 @@
         </h3>
         <button id="btnCloseAiModal" class="w-7 h-7 rounded-full bg-white/5 text-zinc-400 text-xs flex items-center justify-center">✕</button>
       </div>
+      <p class="text-[11px] text-zinc-400 mb-2">Aceita roteiro JSON ou vários códigos &lt;svg&gt; em sequência. Tempos opcionais antes de cada SVG: <span class="font-mono-tech text-zinc-300">&lt;!-- start=0 duration=6 --&gt;</span></p>
       <textarea id="aiJsonInput" rows="7" class="w-full p-3 rounded-xl bg-[#0e0e11] border border-white/15 text-xs font-mono-tech text-zinc-200 focus:outline-none focus:border-amber-400 resize-none"></textarea>
       <div class="flex flex-wrap items-center justify-between gap-2 mt-3">
         <button id="btnLoadAiPreset" class="px-3 py-1.5 rounded-xl bg-[#222228] hover:bg-white/15 text-xs text-amber-300 font-medium">Exemplo Pitágoras</button>
         <div class="flex items-center gap-2">
           <button id="btnMergeAiJson" class="px-3 py-1.5 rounded-xl bg-[#222228] hover:bg-white/15 text-xs text-zinc-200 font-medium">Mesclar</button>
           <button id="btnImportAiJson" class="px-4 py-1.5 rounded-xl bg-[#ff385c] hover:bg-[#ff5272] text-xs font-semibold text-white">Substituir Cena</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 13b. MODAL: COLAR / ENVIAR CÓDIGO SVG PARA DESENHAR                    -->
+  <!-- ===================================================================== -->
+  <div id="svgPasteModal" class="hidden fixed inset-0 z-[60] bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="w-full max-w-lg bg-[#161619] border border-white/15 rounded-2xl p-4 shadow-2xl">
+      <div class="flex items-center justify-between mb-2">
+        <h3 class="text-sm font-bold text-white flex items-center gap-1.5"><span class="text-amber-400">✎</span> Desenhar um SVG</h3>
+        <button id="btnCloseSvgPaste" class="w-7 h-7 rounded-full bg-white/5 text-zinc-400 text-xs flex items-center justify-center">✕</button>
+      </div>
+      <p class="text-[11px] text-zinc-400 mb-2">Cole o código SVG ou envie um arquivo .svg. O lápis desenha o contorno de cada parte e depois preenche.</p>
+      <textarea id="svgPasteInput" rows="8" spellcheck="false" placeholder="&lt;svg viewBox=&quot;0 0 100 100&quot;&gt; ... &lt;/svg&gt;" class="w-full p-3 rounded-xl bg-[#0e0e11] border border-white/15 text-xs font-mono-tech text-zinc-200 focus:outline-none focus:border-amber-400 resize-none"></textarea>
+      <div id="svgPasteStatus" class="text-[11px] mt-2 min-h-[16px] text-zinc-400"></div>
+      <div class="flex flex-wrap items-center justify-between gap-2 mt-2">
+        <label class="px-3 py-1.5 rounded-xl bg-[#222228] hover:bg-white/15 text-xs text-amber-300 font-medium cursor-pointer">
+          Enviar arquivo .svg
+          <input id="svgFileInput" type="file" accept=".svg,image/svg+xml" class="hidden" />
+        </label>
+        <div class="flex items-center gap-2">
+          <button id="btnCancelSvgPaste" class="px-3 py-1.5 rounded-xl bg-[#222228] hover:bg-white/15 text-xs text-zinc-200 font-medium">Cancelar</button>
+          <button id="btnConfirmSvgPaste" class="px-4 py-1.5 rounded-xl bg-[#ff385c] hover:bg-[#ff5272] text-xs font-semibold text-white">Desenhar</button>
         </div>
       </div>
     </div>
@@ -941,7 +967,160 @@
         G['Ú'] = { w: G['U'].w, s: [...G['U'].s, ...acute(0.31)] };
         G['Ç'] = { w: G['C'].w, s: [...G['C'].s, ...cedilla(0.30)] };
 
+        this.addMathSymbols(G);
         return G;
+      }
+
+      addMathSymbols(G) {
+        const r3 = (v) => Math.round(v * 1000) / 1000;
+        const arc = (cx, cy, rx, ry, a0, a1, n = 12) => {
+          const pts = [];
+          for (let k = 0; k <= n; k++) {
+            const t = ((a0 + (a1 - a0) * k / n) * Math.PI) / 180;
+            pts.push([r3(cx + rx * Math.cos(t)), r3(cy + ry * Math.sin(t))]);
+          }
+          return pts;
+        };
+        const mirror = (strokes, w) => strokes.map(st => st.map(([x, y]) => [r3(w - x), y]));
+        const add = (ch, w, s) => { G[ch] = { w, s }; };
+        const tilde = (cx) => [[[cx - 0.11, 0.24], [cx - 0.04, 0.18], [cx + 0.04, 0.25], [cx + 0.11, 0.19]]];
+        const diaer = (cx) => [[[cx - 0.07, 0.25]], [[cx + 0.07, 0.25]]];
+
+        // ---- relações e operadores ----
+        add('≠', 0.58, [...G['='].s, [[0.40, 0.26], [0.18, 0.70]]]);
+        add('≤', 0.56, [[[0.46, 0.20], [0.10, 0.38], [0.46, 0.56]], [[0.10, 0.70], [0.46, 0.70]]]);
+        add('≥', 0.56, mirror(G['≤'].s, 0.56));
+        add('≈', 0.58, [[[0.08, 0.38], [0.18, 0.31], [0.29, 0.38], [0.40, 0.45], [0.50, 0.38]], [[0.08, 0.57], [0.18, 0.50], [0.29, 0.57], [0.40, 0.64], [0.50, 0.57]]]);
+        add('≡', 0.58, [[[0.08, 0.33], [0.50, 0.33]], [[0.08, 0.48], [0.50, 0.48]], [[0.08, 0.63], [0.50, 0.63]]]);
+        add('∼', 0.58, [[[0.06, 0.50], [0.16, 0.40], [0.28, 0.49], [0.40, 0.58], [0.50, 0.48]]]);
+        add('~', 0.58, G['∼'].s);
+        add('∝', 0.56, mirror(G['α'].s, 0.56));
+        add('<', 0.56, [[[0.46, 0.22], [0.10, 0.48], [0.46, 0.74]]]);
+        add('>', 0.56, mirror(G['<'].s, 0.56));
+        add('*', 0.30, [[[0.15, 0.14], [0.15, 0.40]], [[0.04, 0.21], [0.26, 0.33]], [[0.26, 0.21], [0.04, 0.33]]]);
+        add('∘', 0.38, [arc(0.19, 0.48, 0.10, 0.10, 0, 360, 10)]);
+        add('•', 0.30, G['·'].s);
+        add('∙', 0.30, G['·'].s);
+        add('√', 0.64, [[[0.04, 0.52], [0.12, 0.48], [0.24, 0.78], [0.44, 0.12], [0.60, 0.12]]]);
+        add('∠', 0.60, [[[0.50, 0.22], [0.10, 0.74], [0.52, 0.74]]]);
+        add('⊥', 0.58, [[[0.08, 0.74], [0.50, 0.74]], [[0.29, 0.74], [0.29, 0.24]]]);
+        add('∥', 0.54, [[[0.18, 0.14], [0.18, 0.78]], [[0.36, 0.14], [0.36, 0.78]]]);
+        add('‖', 0.54, G['∥'].s);
+        add('|', 0.28, [[[0.14, 0.10], [0.14, 0.86]]]);
+
+        // ---- marcas ----
+        add('′', 0.26, [[[0.15, 0.16], [0.10, 0.34]]]);
+        add('″', 0.36, [[[0.12, 0.16], [0.07, 0.34]], [[0.26, 0.16], [0.21, 0.34]]]);
+        add("'", 0.26, G['′'].s);
+        add('"', 0.36, G['″'].s);
+        add('`', 0.26, [[[0.08, 0.14], [0.18, 0.28]]]);
+        add('°', 0.34, [arc(0.17, 0.26, 0.09, 0.09, 0, 360, 10)]);
+        add('%', 0.58, [arc(0.14, 0.26, 0.07, 0.09, 0, 360, 8), arc(0.44, 0.66, 0.07, 0.09, 0, 360, 8), [[0.48, 0.12], [0.10, 0.80]]]);
+        add('‰', 0.76, [arc(0.14, 0.26, 0.07, 0.09, 0, 360, 8), arc(0.44, 0.66, 0.07, 0.09, 0, 360, 8), arc(0.62, 0.66, 0.07, 0.09, 0, 360, 8), [[0.48, 0.12], [0.10, 0.80]]]);
+        add('$', G['S'].w, [...G['S'].s, [[0.29, 0.06], [0.29, 0.88]]]);
+        add('&', 0.60, [[[0.52, 0.78], [0.16, 0.42], [0.20, 0.22], [0.32, 0.15], [0.43, 0.22], [0.41, 0.36], [0.10, 0.62], [0.12, 0.73], [0.24, 0.78], [0.38, 0.74], [0.54, 0.54]]]);
+        add('#', 0.56, [[[0.20, 0.16], [0.14, 0.78]], [[0.40, 0.16], [0.34, 0.78]], [[0.08, 0.36], [0.50, 0.36]], [[0.06, 0.58], [0.48, 0.58]]]);
+        add('@', 0.68, [arc(0.34, 0.50, 0.28, 0.34, 40, 340, 16), arc(0.30, 0.54, 0.10, 0.12, 0, 360, 8), [[0.40, 0.42], [0.40, 0.64], [0.48, 0.66], [0.54, 0.52]]]);
+        add('^', 0.48, [[[0.08, 0.30], [0.24, 0.14], [0.40, 0.30]]]);
+        add('_', 0.50, [[[0.04, 0.90], [0.46, 0.90]]]);
+        add('{', 0.34, [[[0.28, 0.10], [0.20, 0.14], [0.18, 0.30], [0.17, 0.42], [0.08, 0.48], [0.17, 0.54], [0.18, 0.66], [0.20, 0.82], [0.28, 0.86]]]);
+        add('}', 0.34, mirror(G['{'].s, 0.34));
+        add('⟨', 0.34, [[[0.28, 0.10], [0.10, 0.48], [0.28, 0.86]]]);
+        add('⟩', 0.34, [[[0.06, 0.10], [0.24, 0.48], [0.06, 0.86]]]);
+        add('⌊', 0.34, [[[0.12, 0.10], [0.12, 0.86], [0.26, 0.86]]]);
+        add('⌋', 0.34, [[[0.22, 0.10], [0.22, 0.86], [0.08, 0.86]]]);
+        add('⌈', 0.34, [[[0.12, 0.86], [0.12, 0.10], [0.26, 0.10]]]);
+        add('⌉', 0.34, [[[0.08, 0.10], [0.22, 0.10], [0.22, 0.86]]]);
+        add('…', 0.80, [[[0.14, 0.75]], [[0.40, 0.75]], [[0.66, 0.75]]]);
+        add('⋯', 0.80, [[[0.14, 0.48]], [[0.40, 0.48]], [[0.66, 0.48]]]);
+        const supDigit = (d) => ({ w: r3(G[d].w * 0.6 + 0.04), s: G[d].s.map(st => st.map(([x, y]) => [r3(x * 0.6), r3(0.10 + (y - 0.14) * 0.5)])) });
+        G['²'] = supDigit('2'); G['³'] = supDigit('3'); G['¹'] = supDigit('1');
+
+        // ---- cálculo, conjuntos e lógica ----
+        add('∂', 0.52, [arc(0.27, 0.60, 0.17, 0.18, 0, 360, 12), [[0.42, 0.52], [0.43, 0.30], [0.33, 0.16], [0.20, 0.16]]]);
+        add('∇', 0.64, [[[0.08, 0.14], [0.56, 0.14], [0.32, 0.78], [0.08, 0.14]]]);
+        add('∏', 0.64, [[[0.08, 0.14], [0.56, 0.14]], [[0.16, 0.14], [0.16, 0.78]], [[0.48, 0.14], [0.48, 0.78]]]);
+        add('∮', 0.48, [...G['∫'].s, arc(0.20, 0.48, 0.12, 0.12, 0, 360, 10)]);
+        add('∴', 0.60, [[[0.30, 0.28]], [[0.16, 0.66]], [[0.44, 0.66]]]);
+        add('∵', 0.60, [[[0.16, 0.30]], [[0.44, 0.30]], [[0.30, 0.68]]]);
+        add('∈', 0.56, [[[0.46, 0.22], [0.30, 0.22], [0.18, 0.32], [0.16, 0.48], [0.18, 0.64], [0.30, 0.74], [0.46, 0.74]], [[0.16, 0.48], [0.46, 0.48]]]);
+        add('∋', 0.56, mirror(G['∈'].s, 0.56));
+        add('∉', 0.56, [...G['∈'].s, [[0.42, 0.16], [0.22, 0.82]]]);
+        add('⊂', 0.56, [[[0.46, 0.24], [0.30, 0.24], [0.18, 0.34], [0.16, 0.48], [0.18, 0.62], [0.30, 0.72], [0.46, 0.72]]]);
+        add('⊃', 0.56, mirror(G['⊂'].s, 0.56));
+        add('⊆', 0.56, [...G['⊂'].s, [[0.16, 0.84], [0.46, 0.84]]]);
+        add('⊇', 0.56, mirror(G['⊆'].s, 0.56));
+        add('∪', 0.60, [[[0.12, 0.22], [0.12, 0.50], [0.18, 0.66], [0.30, 0.72], [0.42, 0.66], [0.48, 0.50], [0.48, 0.22]]]);
+        add('∩', 0.60, [[[0.12, 0.74], [0.12, 0.46], [0.18, 0.30], [0.30, 0.24], [0.42, 0.30], [0.48, 0.46], [0.48, 0.74]]]);
+        add('∅', 0.56, [arc(0.28, 0.48, 0.18, 0.26, 0, 360, 14), [[0.10, 0.80], [0.46, 0.16]]]);
+        add('∀', 0.64, [[[0.06, 0.14], [0.32, 0.78], [0.58, 0.14]], [[0.16, 0.40], [0.48, 0.40]]]);
+        add('∃', 0.56, [[[0.12, 0.14], [0.46, 0.14], [0.46, 0.78], [0.12, 0.78]], [[0.46, 0.46], [0.22, 0.46]]]);
+        add('¬', 0.54, [[[0.08, 0.44], [0.46, 0.44], [0.46, 0.64]]]);
+        add('∧', 0.60, [[[0.08, 0.76], [0.30, 0.24], [0.52, 0.76]]]);
+        add('∨', 0.60, [[[0.08, 0.24], [0.30, 0.76], [0.52, 0.24]]]);
+        add('⇒', 0.70, [[[0.06, 0.40], [0.52, 0.40]], [[0.06, 0.58], [0.52, 0.58]], [[0.40, 0.24], [0.62, 0.49], [0.40, 0.74]]]);
+        add('⇐', 0.70, mirror(G['⇒'].s, 0.70));
+        add('⇔', 0.74, [[[0.20, 0.40], [0.54, 0.40]], [[0.20, 0.58], [0.54, 0.58]], [[0.32, 0.24], [0.10, 0.49], [0.32, 0.74]], [[0.42, 0.24], [0.64, 0.49], [0.42, 0.74]]]);
+        add('←', 0.68, mirror(G['→'].s, 0.68));
+        add('↔', 0.74, [[[0.12, 0.48], [0.62, 0.48]], [[0.26, 0.35], [0.12, 0.48], [0.26, 0.61]], [[0.48, 0.35], [0.62, 0.48], [0.48, 0.61]]]);
+        add('↑', 0.56, [[[0.28, 0.78], [0.28, 0.22]], [[0.16, 0.36], [0.28, 0.22], [0.40, 0.36]]]);
+        add('↓', 0.56, [[[0.28, 0.22], [0.28, 0.78]], [[0.16, 0.64], [0.28, 0.78], [0.40, 0.64]]]);
+        add('ℝ', G['R'].w, [...G['R'].s, [[0.17, 0.14], [0.17, 0.78]]]);
+        add('ℕ', G['N'].w, [...G['N'].s, [[0.17, 0.14], [0.17, 0.78]]]);
+        add('ℤ', G['Z'].w, [...G['Z'].s, [[0.14, 0.46], [0.40, 0.46]]]);
+        add('ℚ', G['Q'].w, [...G['Q'].s, [[0.17, 0.22], [0.17, 0.70]]]);
+        add('ℂ', G['C'].w, [...G['C'].s, [[0.17, 0.26], [0.17, 0.66]]]);
+
+        // ---- letras gregas minúsculas ----
+        add('γ', 0.52, [[[0.08, 0.40], [0.27, 0.68]], [[0.46, 0.40], [0.27, 0.68], [0.27, 0.95]]]);
+        add('δ', 0.52, [arc(0.27, 0.60, 0.17, 0.18, 0, 360, 12), [[0.14, 0.18], [0.27, 0.14], [0.39, 0.17], [0.38, 0.30], [0.27, 0.42]]]);
+        add('ε', 0.48, [[[0.40, 0.45], [0.28, 0.40], [0.14, 0.46], [0.22, 0.58], [0.32, 0.58]], [[0.22, 0.58], [0.14, 0.72], [0.28, 0.78], [0.40, 0.72]]]);
+        add('ζ', 0.46, [[[0.14, 0.14], [0.40, 0.14]], [[0.20, 0.14], [0.14, 0.30], [0.30, 0.44], [0.14, 0.60], [0.20, 0.80], [0.34, 0.88], [0.34, 0.95], [0.24, 0.97]]]);
+        add('η', 0.52, [[[0.10, 0.40], [0.10, 0.78]], [[0.10, 0.50], [0.24, 0.39], [0.38, 0.45], [0.40, 0.60], [0.40, 0.95]]]);
+        add('ι', 0.34, [[[0.12, 0.40], [0.12, 0.68], [0.20, 0.78], [0.28, 0.74]]]);
+        add('κ', 0.50, [[[0.10, 0.40], [0.10, 0.78]], [[0.40, 0.40], [0.12, 0.60]], [[0.22, 0.54], [0.42, 0.78]]]);
+        add('λ', 0.50, [[[0.10, 0.14], [0.38, 0.78]], [[0.24, 0.46], [0.08, 0.78]]]);
+        add('μ', 0.52, [[[0.10, 0.40], [0.10, 0.95]], [[0.10, 0.62], [0.14, 0.74], [0.26, 0.78], [0.36, 0.72], [0.40, 0.64]], [[0.40, 0.40], [0.40, 0.78]]]);
+        add('ν', 0.50, [[[0.10, 0.40], [0.14, 0.60], [0.26, 0.78], [0.44, 0.40]]]);
+        add('ξ', 0.46, [[[0.40, 0.16], [0.24, 0.14], [0.12, 0.22], [0.20, 0.32], [0.34, 0.38], [0.14, 0.46], [0.12, 0.62], [0.24, 0.74], [0.34, 0.88], [0.34, 0.95], [0.24, 0.97]]]);
+        add('ο', G['o'].w, G['o'].s);
+        add('ρ', 0.54, [[[0.10, 0.40], [0.10, 0.95]], [[0.10, 0.50], [0.22, 0.40], [0.38, 0.44], [0.42, 0.58], [0.38, 0.72], [0.22, 0.78], [0.10, 0.68]]]);
+        add('σ', 0.54, [arc(0.24, 0.60, 0.17, 0.19, 0, 360, 12), [[0.24, 0.40], [0.48, 0.40]]]);
+        add('ς', 0.46, [[[0.40, 0.44], [0.26, 0.40], [0.12, 0.48], [0.12, 0.68], [0.26, 0.78], [0.38, 0.76], [0.36, 0.88]]]);
+        add('τ', 0.50, [[[0.06, 0.40], [0.44, 0.40]], [[0.24, 0.40], [0.24, 0.70], [0.32, 0.78], [0.40, 0.74]]]);
+        add('υ', 0.52, [[[0.10, 0.40], [0.10, 0.62], [0.20, 0.76], [0.34, 0.74], [0.42, 0.60], [0.42, 0.40]]]);
+        add('φ', 0.58, [[[0.29, 0.30], [0.29, 0.95]], arc(0.29, 0.60, 0.20, 0.17, 0, 360, 12)]);
+        add('ϕ', 0.58, G['φ'].s);
+        add('χ', 0.52, [[[0.08, 0.40], [0.44, 0.95]], [[0.44, 0.40], [0.08, 0.95]]]);
+        add('ψ', 0.56, [[[0.28, 0.14], [0.28, 0.95]], [[0.08, 0.40], [0.10, 0.62], [0.28, 0.76], [0.46, 0.62], [0.48, 0.40]]]);
+        add('ω', 0.62, [[[0.06, 0.40], [0.08, 0.68], [0.20, 0.78], [0.31, 0.64], [0.31, 0.46]], [[0.31, 0.64], [0.42, 0.78], [0.54, 0.68], [0.56, 0.40]]]);
+        add('δ', 0.52, G['δ'].s);
+
+        // ---- letras gregas maiúsculas ----
+        add('Γ', 0.54, [[[0.50, 0.14], [0.10, 0.14], [0.10, 0.78]]]);
+        add('Θ', 0.64, [arc(0.32, 0.46, 0.24, 0.32, 0, 360, 14), [[0.18, 0.46], [0.46, 0.46]]]);
+        add('Λ', 0.64, [[[0.06, 0.78], [0.32, 0.14], [0.58, 0.78]]]);
+        add('Ξ', 0.60, [[[0.08, 0.14], [0.52, 0.14]], [[0.16, 0.46], [0.44, 0.46]], [[0.08, 0.78], [0.52, 0.78]]]);
+        add('Π', 0.64, G['∏'].s);
+        add('Σ', 0.62, G['∑'].s);
+        add('Φ', 0.66, [arc(0.34, 0.46, 0.20, 0.22, 0, 360, 12), [[0.34, 0.14], [0.34, 0.78]]]);
+        add('Ψ', 0.68, [[[0.34, 0.14], [0.34, 0.78]], [[0.08, 0.14], [0.10, 0.50], [0.34, 0.62], [0.58, 0.50], [0.60, 0.14]]]);
+        add('Ω', 0.72, [[[0.08, 0.78], [0.20, 0.78], [0.12, 0.60], [0.10, 0.40], [0.20, 0.20], [0.38, 0.14], [0.54, 0.20], [0.62, 0.40], [0.60, 0.60], [0.52, 0.78], [0.64, 0.78]]]);
+
+        // ---- acentos extras (trema e til) ----
+        add('ñ', G['n'].w, [...G['n'].s, ...tilde(0.26)]);
+        add('Ñ', G['N'].w, [...G['N'].s, ...tilde(0.32)]);
+        add('ä', G['a'].w, [...G['a'].s, ...diaer(0.26)]);
+        add('ë', G['e'].w, [...G['e'].s, ...diaer(0.26)]);
+        add('ï', G['i'].w, [[[0.14, 0.40], [0.14, 0.78]], ...diaer(0.14)]);
+        add('ö', G['o'].w, [...G['o'].s, ...diaer(0.26)]);
+        add('ü', G['u'].w, [...G['u'].s, ...diaer(0.26)]);
+        add('ÿ', G['y'].w, [...G['y'].s, ...diaer(0.25)]);
+        add('Ä', G['A'].w, [...G['A'].s, ...diaer(0.32)]);
+        add('Ë', G['E'].w, [...G['E'].s, ...diaer(0.30)]);
+        add('Ï', G['I'].w, [...G['I'].s, ...diaer(0.18)]);
+        add('Ö', G['O'].w, [...G['O'].s, ...diaer(0.32)]);
+        add('Ü', G['U'].w, [...G['U'].s, ...diaer(0.31)]);
       }
 
       getGlyph(ch) {
@@ -958,10 +1137,25 @@
       constructor(typo) {
         this.typo = typo;
         this.macroMap = {
-          'pm': '±', 'mp': '±', 'times': '×', 'div': '÷', 'cdot': '·',
-          'pi': 'π', 'theta': 'θ', 'alpha': 'α', 'beta': 'β',
-          'Delta': 'Δ', 'delta': 'Δ', 'sum': '∑', 'int': '∫',
-          'infty': '∞', 'to': '→', 'rightarrow': '→', 'leq': '=', 'geq': '=', 'neq': '='
+          'pm': '±', 'mp': '±', 'times': '×', 'div': '÷', 'cdot': '·', 'ast': '*', 'bullet': '•', 'circ': '∘',
+          'leq': '≤', 'le': '≤', 'geq': '≥', 'ge': '≥', 'neq': '≠', 'ne': '≠', 'approx': '≈', 'simeq': '≈', 'cong': '≈',
+          'equiv': '≡', 'sim': '∼', 'propto': '∝', 'lt': '<', 'gt': '>',
+          'infty': '∞', 'sum': '∑', 'prod': '∏', 'int': '∫', 'oint': '∮', 'partial': '∂', 'nabla': '∇',
+          'to': '→', 'rightarrow': '→', 'longrightarrow': '→', 'mapsto': '→', 'leftarrow': '←', 'gets': '←',
+          'leftrightarrow': '↔', 'uparrow': '↑', 'downarrow': '↓',
+          'Rightarrow': '⇒', 'implies': '⇒', 'Leftarrow': '⇐', 'Leftrightarrow': '⇔', 'iff': '⇔',
+          'in': '∈', 'notin': '∉', 'ni': '∋', 'subset': '⊂', 'supset': '⊃', 'subseteq': '⊆', 'supseteq': '⊇',
+          'cup': '∪', 'cap': '∩', 'emptyset': '∅', 'varnothing': '∅', 'forall': '∀', 'exists': '∃',
+          'neg': '¬', 'lnot': '¬', 'land': '∧', 'wedge': '∧', 'lor': '∨', 'vee': '∨',
+          'therefore': '∴', 'because': '∵', 'angle': '∠', 'perp': '⊥', 'parallel': '∥', 'degree': '°', 'prime': '′',
+          'ldots': '…', 'dots': '…', 'cdots': '⋯', 'langle': '⟨', 'rangle': '⟩', 'lfloor': '⌊', 'rfloor': '⌋', 'lceil': '⌈', 'rceil': '⌉',
+          'surd': '√', 'vert': '|', 'lvert': '|', 'rvert': '|', 'Vert': '‖',
+          'pi': 'π', 'varpi': 'π', 'theta': 'θ', 'vartheta': 'θ', 'alpha': 'α', 'beta': 'β', 'gamma': 'γ', 'delta': 'δ',
+          'epsilon': 'ε', 'varepsilon': 'ε', 'zeta': 'ζ', 'eta': 'η', 'iota': 'ι', 'kappa': 'κ', 'lambda': 'λ', 'mu': 'μ',
+          'nu': 'ν', 'xi': 'ξ', 'omicron': 'ο', 'rho': 'ρ', 'varrho': 'ρ', 'sigma': 'σ', 'varsigma': 'ς', 'tau': 'τ',
+          'upsilon': 'υ', 'phi': 'φ', 'varphi': 'φ', 'chi': 'χ', 'psi': 'ψ', 'omega': 'ω',
+          'Gamma': 'Γ', 'Delta': 'Δ', 'Theta': 'Θ', 'Lambda': 'Λ', 'Xi': 'Ξ', 'Pi': 'Π', 'Sigma': 'Σ',
+          'Phi': 'Φ', 'Psi': 'Ψ', 'Omega': 'Ω'
         };
       }
 
@@ -971,6 +1165,34 @@
 
         const skipSpaces = () => {
           while (i < len && src[i] === ' ') i++;
+        };
+
+        const atRe = (re) => re.test(src.slice(i, i + 8));
+        const trimNodes = (nodes) => {
+          const a = nodes.slice();
+          while (a.length && a[0].type === 'char' && a[0].value === ' ') a.shift();
+          while (a.length && a[a.length - 1].type === 'char' && a[a.length - 1].value === ' ') a.pop();
+          return a;
+        };
+        const readDelim = () => {
+          skipSpaces();
+          if (i >= len) return null;
+          const ch = src[i];
+          if (ch === '\\') {
+            i++;
+            if (i < len && !/[a-zA-Z]/.test(src[i])) {
+              const sc = src[i++];
+              if (sc === '|') return '‖';
+              return sc;
+            }
+            let cmd = '';
+            while (i < len && /[a-zA-Z]/.test(src[i])) cmd += src[i++];
+            if (cmd === 'Vert') return '‖';
+            if (cmd === 'vert' || cmd === 'lvert' || cmd === 'rvert') return '|';
+            return this.macroMap[cmd] || null;
+          }
+          i++;
+          return ch === '.' ? null : ch;
         };
 
         const parseGroup = () => {
@@ -1003,16 +1225,117 @@
               cmd += src[i++];
             }
             if (!cmd && i < len) {
-              return { type: 'char', value: src[i++] };
+              const sc = src[i++];
+              if (sc === ',' || sc === ';' || sc === ':' || sc === ' ' || sc === '\\') return { type: 'char', value: ' ' };
+              if (sc === '!') return { type: 'seq', children: [] };
+              return { type: 'char', value: sc };
             }
-            if (cmd === 'frac') {
+            if (cmd === 'frac' || cmd === 'dfrac' || cmd === 'tfrac') {
               const num = parseGroup();
               const den = parseGroup();
               return { type: 'frac', num, den };
             }
+            if (cmd === 'binom' || cmd === 'dbinom' || cmd === 'tbinom') {
+              const num = parseGroup();
+              const den = parseGroup();
+              return { type: 'seq', children: [{ type: 'char', value: '(' }, { type: 'frac', num, den, noBar: true }, { type: 'char', value: ')' }] };
+            }
             if (cmd === 'sqrt') {
+              skipSpaces();
+              let index = null;
+              if (i < len && src[i] === '[') {
+                i++;
+                index = { type: 'seq', children: parseSeq(']') };
+                if (i < len && src[i] === ']') i++;
+              }
               const body = parseGroup();
-              return { type: 'sqrt', body };
+              return { type: 'sqrt', body, index };
+            }
+            const accentKinds = { overline: 'overline', bar: 'overline', underline: 'underline', vec: 'vec', overrightarrow: 'vec', hat: 'hat', widehat: 'hat', tilde: 'tilde', widetilde: 'tilde', dot: 'dot', ddot: 'ddot' };
+            if (accentKinds[cmd]) {
+              return { type: 'accent', kind: accentKinds[cmd], body: parseGroup() };
+            }
+            if (cmd === 'mathbb') {
+              const body = parseGroup();
+              const bb = { R: 'ℝ', N: 'ℕ', Z: 'ℤ', Q: 'ℚ', C: 'ℂ' };
+              if (body.type === 'seq' && body.children.length === 1 && body.children[0].type === 'char' && bb[body.children[0].value]) {
+                return { type: 'char', value: bb[body.children[0].value] };
+              }
+              return body;
+            }
+            if (['text', 'textrm', 'textbf', 'textit', 'mathrm', 'mathbf', 'mathit', 'mathcal', 'mathsf', 'mathtt', 'mbox', 'boldsymbol', 'bm', 'operatorname'].includes(cmd)) {
+              return parseGroup();
+            }
+            if (['displaystyle', 'textstyle', 'limits', 'nolimits'].includes(cmd)) {
+              return { type: 'seq', children: [] };
+            }
+            if (cmd === 'left') {
+              const ld = readDelim();
+              const nodes = parseSeq(null, true);
+              let rd = null;
+              if (atRe(/^\\right(?![a-zA-Z])/)) { i += 6; rd = readDelim(); }
+              return { type: 'delim', l: ld, r: rd, body: { type: 'seq', children: nodes } };
+            }
+            if (cmd === 'begin') {
+              skipSpaces();
+              let envName = '';
+              if (i < len && src[i] === '{') {
+                const j = src.indexOf('}', i);
+                if (j > 0) { envName = src.slice(i + 1, j).trim().replace('*', ''); i = j + 1; }
+              }
+              let spec = null;
+              if (envName === 'array') {
+                skipSpaces();
+                if (i < len && src[i] === '{') {
+                  const j = src.indexOf('}', i);
+                  if (j > 0) { spec = src.slice(i + 1, j).replace(/[^lcr]/g, '').split(''); i = j + 1; }
+                }
+              }
+              const rows = [];
+              let cells = [];
+              let guard = 0;
+              while (i < len && guard++ < 500) {
+                const startI = i;
+                const cellNodes = trimNodes(parseSeq(null, false, true));
+                cells.push({ type: 'seq', children: cellNodes });
+                if (src[i] === '&') { i++; continue; }
+                if (src.startsWith('\\\\', i)) {
+                  i += 2;
+                  if (src[i] === '[') { const j = src.indexOf(']', i); if (j > 0) i = j + 1; }
+                  rows.push(cells);
+                  cells = [];
+                  continue;
+                }
+                if (atRe(/^\\end(?![a-zA-Z])/)) {
+                  i += 4;
+                  skipSpaces();
+                  if (i < len && src[i] === '{') { const j = src.indexOf('}', i); if (j > 0) i = j + 1; }
+                  break;
+                }
+                if (i === startI) break;
+              }
+              if (cells.length && !(cells.length === 1 && cells[0].children.length === 0 && rows.length > 0)) rows.push(cells);
+              const dm = { pmatrix: ['(', ')'], bmatrix: ['[', ']'], Bmatrix: ['{', '}'], vmatrix: ['|', '|'], Vmatrix: ['‖', '‖'], cases: ['{', null] };
+              const dl = dm[envName] || [null, null];
+              const isAligned = ['aligned', 'align', 'alignat', 'split', 'eqnarray'].includes(envName);
+              const nCols = rows.reduce((m, r) => Math.max(m, r.length), 1);
+              let aligns = [];
+              for (let c = 0; c < nCols; c++) {
+                if (envName === 'cases') aligns.push('l');
+                else if (isAligned) aligns.push(c % 2 === 0 ? 'r' : 'l');
+                else if (spec && spec[c]) aligns.push(spec[c]);
+                else aligns.push('c');
+              }
+              const colGap = envName === 'cases' ? 0.8 : (isAligned ? 0.1 : 0.9);
+              return { type: 'matrix', rows, delimL: dl[0], delimR: dl[1], aligns, colGap };
+            }
+            if (['right', 'bigl', 'bigr', 'Bigl', 'Bigr', 'biggl', 'biggr', 'big', 'Big'].includes(cmd)) {
+              const d = parseAtom();
+              if (!d || (d.type === 'char' && d.value === '.')) return { type: 'seq', children: [] };
+              return d;
+            }
+            if (cmd === 'quad' || cmd === 'qquad') {
+              return { type: 'seq', children: [{ type: 'char', value: ' ' }, { type: 'char', value: ' ' }] };
             }
             if (this.macroMap[cmd]) {
               return { type: 'char', value: this.macroMap[cmd] };
@@ -1024,10 +1347,12 @@
           return { type: 'char', value: ch };
         };
 
-        const parseSeq = (stopChar = null) => {
+        const parseSeq = (stopChar = null, stopRight = false, cellMode = false) => {
           const items = [];
           while (i < len) {
             if (stopChar && src[i] === stopChar) break;
+            if (stopRight && atRe(/^\\right(?![a-zA-Z])/)) break;
+            if (cellMode && (src[i] === '&' || src.startsWith('\\\\', i) || atRe(/^\\end(?![a-zA-Z])/))) break;
             const base = parseAtom();
             if (!base) break;
 
@@ -1108,14 +1433,17 @@
           const padLeft = fontSize * 0.12;
           const padRight = fontSize * 0.10;
           const topClearance = fontSize * 0.24;
+          const idxM = node.index ? this.measure(node.index, fontSize * 0.5, spacing) : null;
+          const idxShift = idxM ? Math.max(0, idxM.width - hookW * 0.5) : 0;
           const asc = bodyM.ascent + topClearance;
           const desc = bodyM.descent + fontSize * 0.06;
           return {
-            width: hookW + padLeft + bodyM.width + padRight,
+            width: idxShift + hookW + padLeft + bodyM.width + padRight,
             ascent: asc,
             descent: desc,
             height: asc + desc,
             bodyM,
+            idxShift,
             hookW,
             padLeft,
             padRight,
@@ -1123,7 +1451,61 @@
           };
         }
 
+        if (node.type === 'delim') {
+          const bodyM = this.measure(node.body, fontSize, spacing);
+          const H = bodyM.ascent + bodyM.descent;
+          const stretch = H > fontSize * 1.08;
+          const sx = this.delimSx(H, fontSize);
+          const wOf = (ch) => (ch ? (this.typo.getGlyph(ch).w * (stretch ? sx : 1) + (stretch ? 0.05 : spacing)) * fontSize : 0);
+          const lw = wOf(node.l), rw = wOf(node.r);
+          return { width: lw + bodyM.width + rw, ascent: bodyM.ascent, descent: bodyM.descent, height: H, bodyM, lw, rw, stretch, sx, H };
+        }
+
+        if (node.type === 'matrix') {
+          const rows = node.rows;
+          const nC = rows.reduce((m, r) => Math.max(m, r.length), 1);
+          const cellM = rows.map(r => r.map(c => this.measure(c, fontSize, spacing)));
+          const colW = new Array(nC).fill(0);
+          const rowAsc = [];
+          const rowDesc = [];
+          cellM.forEach((r, ri) => {
+            let a = fontSize * 0.78, d = fontSize * 0.22;
+            r.forEach((m, ci) => {
+              colW[ci] = Math.max(colW[ci], m.width);
+              a = Math.max(a, m.ascent);
+              d = Math.max(d, m.descent);
+            });
+            rowAsc[ri] = a;
+            rowDesc[ri] = d;
+          });
+          const rowGap = fontSize * 0.28;
+          const colGap = fontSize * node.colGap;
+          const rowsH = rowAsc.reduce((t, a, ri) => t + a + rowDesc[ri], 0) + Math.max(0, rows.length - 1) * rowGap;
+          const bodyW = colW.reduce((t, w) => t + w, 0) + Math.max(0, nC - 1) * colGap;
+          const axis = fontSize * 0.30;
+          const ascent = Math.max(fontSize * 0.78, rowsH / 2 + axis);
+          const descent = Math.max(fontSize * 0.22, rowsH / 2 - axis);
+          const stretchH = rowsH + fontSize * 0.20;
+          const sx = this.delimSx(stretchH, fontSize);
+          const pad = fontSize * 0.10;
+          const gW = (ch) => (ch ? this.typo.getGlyph(ch).w * sx * fontSize : 0);
+          const lw = node.delimL ? gW(node.delimL) + pad : pad * 0.5;
+          const rw = node.delimR ? gW(node.delimR) + pad : pad * 0.5;
+          return { width: lw + bodyW + rw, ascent, descent, height: ascent + descent, cellM, colW, rowAsc, rowDesc, rowGap, colGap, rowsH, bodyW, lw, rw, sx, pad };
+        }
+
+        if (node.type === 'accent') {
+          const bodyM = this.measure(node.body, fontSize, spacing);
+          const up = node.kind === 'underline' ? 0 : fontSize * 0.12;
+          const down = node.kind === 'underline' ? fontSize * 0.14 : 0;
+          return { width: bodyM.width, ascent: bodyM.ascent + up, descent: bodyM.descent + down, height: bodyM.ascent + up + bodyM.descent + down, bodyM };
+        }
+
         return { width: 0, ascent: fontSize * 0.78, descent: fontSize * 0.22, height: fontSize };
+      }
+
+      delimSx(H, size) {
+        return H > size * 1.08 ? Math.min(1.4, 0.95 + (H / size - 1) * 0.15) : 1;
       }
 
       compile(latexSrc, fontSize, spacing = 0.16) {
@@ -1131,6 +1513,19 @@
         const metrics = this.measure(ast, fontSize, spacing);
         const strokes = [];
         const glyphUnits = [];
+
+        const emitDelim = (ch, x, yTop, yBot, size, sx) => {
+          const g = this.typo.getGlyph(ch);
+          const unitIdx = glyphUnits.length;
+          const unitStrokes = [];
+          for (const st of g.s) {
+            const pts = st.map(([nx, ny]) => ({ x: x + nx * size * sx, y: yTop + ((ny - 0.10) / 0.76) * (yBot - yTop) }));
+            pts.unitIndex = unitIdx;
+            strokes.push(pts);
+            unitStrokes.push(pts);
+          }
+          glyphUnits.push({ char: ch, displayLabel: ch, strokes: unitStrokes });
+        };
 
         const emitNode = (node, x, baselineY, size) => {
           if (!node) return;
@@ -1188,11 +1583,13 @@
             const numBaseline = barY - gap - m.numM.descent;
             emitNode(node.num, numX, numBaseline, m.childSize);
 
-            const barPts = [{ x: barX0, y: barY }, { x: barX1, y: barY }];
-            const unitIdx = glyphUnits.length;
-            barPts.unitIndex = unitIdx;
-            strokes.push(barPts);
-            glyphUnits.push({ char: 'frac_bar', displayLabel: '— (Fração)', strokes: [barPts] });
+            if (!node.noBar) {
+              const barPts = [{ x: barX0, y: barY }, { x: barX1, y: barY }];
+              const unitIdx = glyphUnits.length;
+              barPts.unitIndex = unitIdx;
+              strokes.push(barPts);
+              glyphUnits.push({ char: 'frac_bar', displayLabel: '— (Fração)', strokes: [barPts] });
+            }
 
             const denX = barX0 + (m.barW - m.denM.width) * 0.5;
             const denBaseline = barY + gap + m.denM.ascent;
@@ -1204,10 +1601,10 @@
             const m = this.measure(node, size, spacing);
             const topY = baselineY - m.bodyM.ascent - m.topClearance * 0.65;
             const botY = baselineY + m.bodyM.descent * 0.85;
-            const x0 = x;
-            const x1 = x + m.hookW * 0.28;
-            const x2 = x + m.hookW * 0.56;
-            const x3 = x + m.hookW;
+            const x0 = x + m.idxShift;
+            const x1 = x0 + m.hookW * 0.28;
+            const x2 = x0 + m.hookW * 0.56;
+            const x3 = x0 + m.hookW;
             const xEnd = x + m.width - m.padRight * 0.3;
 
             const radPts = [
@@ -1222,7 +1619,90 @@
             strokes.push(radPts);
             glyphUnits.push({ char: 'sqrt', displayLabel: '√ (Raiz)', strokes: [radPts] });
 
+            if (node.index) emitNode(node.index, x, baselineY - size * 0.36, size * 0.5);
             emitNode(node.body, x3 + m.padLeft, baselineY, size);
+            return;
+          }
+
+          if (node.type === 'delim') {
+            const m = this.measure(node, size, spacing);
+            const yTop = baselineY - m.bodyM.ascent + size * 0.10;
+            const yBot = baselineY + m.bodyM.descent - size * 0.14;
+            let cx = x;
+            if (node.l) {
+              if (m.stretch) emitDelim(node.l, cx, yTop, yBot, size, m.sx);
+              else emitNode({ type: 'char', value: node.l }, cx, baselineY, size);
+              cx += m.lw;
+            }
+            emitNode(node.body, cx, baselineY, size);
+            cx += m.bodyM.width;
+            if (node.r) {
+              if (m.stretch) emitDelim(node.r, cx, yTop, yBot, size, m.sx);
+              else emitNode({ type: 'char', value: node.r }, cx, baselineY, size);
+            }
+            return;
+          }
+
+          if (node.type === 'matrix') {
+            const m = this.measure(node, size, spacing);
+            const axisY = baselineY - size * 0.30;
+            const yTop = axisY - m.rowsH / 2;
+            const dTop = yTop - size * 0.10;
+            const dBot = yTop + m.rowsH + size * 0.10;
+            if (node.delimL) emitDelim(node.delimL, x, dTop, dBot, size, m.sx);
+            const x0 = x + m.lw;
+            let yy = yTop;
+            node.rows.forEach((row, ri) => {
+              const rowBase = yy + m.rowAsc[ri];
+              let xx = x0;
+              for (let ci = 0; ci < m.colW.length; ci++) {
+                const cell = row[ci];
+                if (cell) {
+                  const cw = m.cellM[ri][ci].width;
+                  const al = node.aligns[ci] || 'c';
+                  const off = al === 'l' ? 0 : (al === 'r' ? m.colW[ci] - cw : (m.colW[ci] - cw) / 2);
+                  emitNode(cell, xx + off, rowBase, size);
+                }
+                xx += m.colW[ci] + m.colGap;
+              }
+              yy += m.rowAsc[ri] + m.rowDesc[ri] + m.rowGap;
+            });
+            if (node.delimR) emitDelim(node.delimR, x0 + m.bodyW + m.pad, dTop, dBot, size, m.sx);
+            return;
+          }
+
+          if (node.type === 'accent') {
+            const m = this.measure(node, size, spacing);
+            emitNode(node.body, x, baselineY, size);
+            const bw = m.bodyM.width;
+            const topY = baselineY - m.bodyM.ascent + size * 0.06;
+            const xa = x + size * 0.06;
+            const xb = x + Math.max(size * 0.22, bw - size * 0.10);
+            const xm = (xa + xb) / 2;
+            const deco = (pts, label) => {
+              const u = glyphUnits.length;
+              pts.unitIndex = u;
+              strokes.push(pts);
+              glyphUnits.push({ char: 'accent', displayLabel: label, strokes: [pts] });
+            };
+            if (node.kind === 'overline') deco([{ x: xa, y: topY }, { x: xb, y: topY }], 'Barra');
+            else if (node.kind === 'underline') deco([{ x: xa, y: baselineY + m.bodyM.descent + size * 0.04 }, { x: xb, y: baselineY + m.bodyM.descent + size * 0.04 }], 'Sublinhado');
+            else if (node.kind === 'vec') {
+              const h = size * 0.11;
+              deco([{ x: xa, y: topY }, { x: xb, y: topY }], 'Vetor');
+              deco([{ x: xb - h, y: topY - h * 0.7 }, { x: xb, y: topY }, { x: xb - h, y: topY + h * 0.7 }], 'Seta do vetor');
+            } else if (node.kind === 'hat') {
+              const h = size * 0.10;
+              deco([{ x: xm - h * 1.3, y: topY + h * 0.7 }, { x: xm, y: topY - h * 0.5 }, { x: xm + h * 1.3, y: topY + h * 0.7 }], 'Chapéu');
+            } else if (node.kind === 'tilde') {
+              const h = size * 0.06;
+              deco([{ x: xm - size * 0.14, y: topY + h }, { x: xm - size * 0.06, y: topY - h }, { x: xm + size * 0.06, y: topY + h }, { x: xm + size * 0.14, y: topY - h }], 'Til');
+            } else if (node.kind === 'dot') {
+              deco([{ x: xm, y: topY }], 'Ponto');
+            } else if (node.kind === 'ddot') {
+              deco([{ x: xm - size * 0.07, y: topY }], 'Ponto');
+              deco([{ x: xm + size * 0.07, y: topY }], 'Ponto');
+            }
             return;
           }
         };
@@ -1644,6 +2124,295 @@
 
     /**
      * =========================================================================
+     * 3b. SVG DRAWING KIT — converte SVG em traços (contorno + preenchimento)
+     * =========================================================================
+     */
+    const SvgDrawingKit = (() => {
+      const mul = (m, n) => [
+        m[0] * n[0] + m[2] * n[1], m[1] * n[0] + m[3] * n[1],
+        m[0] * n[2] + m[2] * n[3], m[1] * n[2] + m[3] * n[3],
+        m[0] * n[4] + m[2] * n[5] + m[4], m[1] * n[4] + m[3] * n[5] + m[5]
+      ];
+      const apply = (m, x, y) => ({ x: m[0] * x + m[2] * y + m[4], y: m[1] * x + m[3] * y + m[5] });
+
+      const parseTransform = (str) => {
+        let m = [1, 0, 0, 1, 0, 0];
+        if (!str) return m;
+        const re = /(\w+)\s*\(([^)]*)\)/g;
+        let r;
+        while ((r = re.exec(str))) {
+          const a = r[2].split(/[\s,]+/).filter(Boolean).map(Number);
+          let t = [1, 0, 0, 1, 0, 0];
+          switch (r[1]) {
+            case 'translate': t = [1, 0, 0, 1, a[0] || 0, a[1] || 0]; break;
+            case 'scale': t = [a[0], 0, 0, a[1] !== undefined ? a[1] : a[0], 0, 0]; break;
+            case 'rotate': {
+              const rad = (a[0] || 0) * Math.PI / 180, c = Math.cos(rad), s = Math.sin(rad);
+              t = [c, s, -s, c, 0, 0];
+              if (a.length >= 3) t = mul(mul([1, 0, 0, 1, a[1], a[2]], t), [1, 0, 0, 1, -a[1], -a[2]]);
+              break;
+            }
+            case 'matrix': if (a.length === 6) t = a; break;
+            case 'skewX': t = [1, 0, Math.tan((a[0] || 0) * Math.PI / 180), 1, 0, 0]; break;
+            case 'skewY': t = [1, Math.tan((a[0] || 0) * Math.PI / 180), 0, 1, 0, 0]; break;
+          }
+          m = mul(m, t);
+        }
+        return m;
+      };
+
+      const cubic = (p0, p1, p2, p3, out, N = 18) => {
+        for (let i = 1; i <= N; i++) {
+          const t = i / N, u = 1 - t;
+          out.push({
+            x: u * u * u * p0.x + 3 * u * u * t * p1.x + 3 * u * t * t * p2.x + t * t * t * p3.x,
+            y: u * u * u * p0.y + 3 * u * u * t * p1.y + 3 * u * t * t * p2.y + t * t * t * p3.y
+          });
+        }
+      };
+      const quad = (p0, p1, p2, out, N = 14) => {
+        for (let i = 1; i <= N; i++) {
+          const t = i / N, u = 1 - t;
+          out.push({ x: u * u * p0.x + 2 * u * t * p1.x + t * t * p2.x, y: u * u * p0.y + 2 * u * t * p1.y + t * t * p2.y });
+        }
+      };
+      const arc = (p0, rx, ry, phiDeg, fa, fs, x, y, out) => {
+        if (rx === 0 || ry === 0) { out.push({ x, y }); return; }
+        rx = Math.abs(rx); ry = Math.abs(ry);
+        const phi = phiDeg * Math.PI / 180, cp = Math.cos(phi), sp = Math.sin(phi);
+        const dx = (p0.x - x) / 2, dy = (p0.y - y) / 2;
+        const x1 = cp * dx + sp * dy, y1 = -sp * dx + cp * dy;
+        const lam = (x1 * x1) / (rx * rx) + (y1 * y1) / (ry * ry);
+        if (lam > 1) { const s = Math.sqrt(lam); rx *= s; ry *= s; }
+        const sign = fa === fs ? -1 : 1;
+        const num = rx * rx * ry * ry - rx * rx * y1 * y1 - ry * ry * x1 * x1;
+        const den = rx * rx * y1 * y1 + ry * ry * x1 * x1;
+        const co = sign * Math.sqrt(Math.max(0, num / (den || 1)));
+        const cxp = co * (rx * y1) / ry, cyp = co * -(ry * x1) / rx;
+        const cx = cp * cxp - sp * cyp + (p0.x + x) / 2;
+        const cy = sp * cxp + cp * cyp + (p0.y + y) / 2;
+        const ang = (ux, uy, vx, vy) => {
+          const a = Math.atan2(ux * vy - uy * vx, ux * vx + uy * vy);
+          return a;
+        };
+        const th1 = ang(1, 0, (x1 - cxp) / rx, (y1 - cyp) / ry);
+        let dth = ang((x1 - cxp) / rx, (y1 - cyp) / ry, (-x1 - cxp) / rx, (-y1 - cyp) / ry);
+        if (!fs && dth > 0) dth -= 2 * Math.PI;
+        else if (fs && dth < 0) dth += 2 * Math.PI;
+        const N = Math.max(6, Math.ceil(Math.abs(dth) / (Math.PI / 18)));
+        for (let i = 1; i <= N; i++) {
+          const a = th1 + dth * i / N;
+          out.push({
+            x: cp * rx * Math.cos(a) - sp * ry * Math.sin(a) + cx,
+            y: sp * rx * Math.cos(a) + cp * ry * Math.sin(a) + cy
+          });
+        }
+      };
+
+      // Lê o atributo "d" de um <path> e devolve subcaminhos [{pts, closed}]
+      const parsePathData = (d) => {
+        const subs = [];
+        let i = 0;
+        const n = d.length;
+        const skip = () => { while (i < n && /[\s,]/.test(d[i])) i++; };
+        const numRe = /[-+]?(?:\d+\.?\d*|\.\d+)(?:[eE][-+]?\d+)?/y;
+        const num = () => {
+          skip(); numRe.lastIndex = i;
+          const m = numRe.exec(d);
+          if (!m) return NaN;
+          i += m[0].length;
+          return parseFloat(m[0]);
+        };
+        const flag = () => { skip(); const c = d[i++]; return c === '1' ? 1 : 0; };
+        let cmd = '', cur = { x: 0, y: 0 }, start = { x: 0, y: 0 }, last = null, lastCmd = '';
+        let sub = null;
+        const begin = (p) => { sub = { pts: [{ ...p }], closed: false }; subs.push(sub); start = { ...p }; };
+        while (true) {
+          skip();
+          if (i >= n) break;
+          if (/[A-Za-z]/.test(d[i])) cmd = d[i++];
+          else if (!cmd) break;
+          const rel = cmd === cmd.toLowerCase();
+          const C = cmd.toUpperCase();
+          if (C === 'Z') {
+            if (sub) { sub.closed = true; sub.pts.push({ ...start }); cur = { ...start }; }
+            lastCmd = 'Z'; sub = null; continue;
+          }
+          const ox = rel ? cur.x : 0, oy = rel ? cur.y : 0;
+          if (C === 'M') {
+            const x = num() + ox, y = num() + oy;
+            if (isNaN(x) || isNaN(y)) break;
+            cur = { x, y }; begin(cur); cmd = rel ? 'l' : 'L'; lastCmd = 'M'; continue;
+          }
+          if (!sub) begin(cur);
+          if (C === 'L') { const x = num() + ox, y = num() + oy; if (isNaN(x)) break; cur = { x, y }; sub.pts.push({ ...cur }); }
+          else if (C === 'H') { const x = num() + ox; if (isNaN(x)) break; cur = { x, y: cur.y }; sub.pts.push({ ...cur }); }
+          else if (C === 'V') { const y = num() + oy; if (isNaN(y)) break; cur = { x: cur.x, y }; sub.pts.push({ ...cur }); }
+          else if (C === 'C') {
+            const x1 = num() + ox, y1 = num() + oy, x2 = num() + ox, y2 = num() + oy, x = num() + ox, y = num() + oy;
+            if (isNaN(x)) break;
+            cubic(cur, { x: x1, y: y1 }, { x: x2, y: y2 }, { x, y }, sub.pts);
+            last = { x: x2, y: y2 }; cur = { x, y };
+          } else if (C === 'S') {
+            const x2 = num() + ox, y2 = num() + oy, x = num() + ox, y = num() + oy;
+            if (isNaN(x)) break;
+            const p1 = (lastCmd === 'C' || lastCmd === 'S') && last ? { x: 2 * cur.x - last.x, y: 2 * cur.y - last.y } : { ...cur };
+            cubic(cur, p1, { x: x2, y: y2 }, { x, y }, sub.pts);
+            last = { x: x2, y: y2 }; cur = { x, y };
+          } else if (C === 'Q') {
+            const x1 = num() + ox, y1 = num() + oy, x = num() + ox, y = num() + oy;
+            if (isNaN(x)) break;
+            quad(cur, { x: x1, y: y1 }, { x, y }, sub.pts);
+            last = { x: x1, y: y1 }; cur = { x, y };
+          } else if (C === 'T') {
+            const x = num() + ox, y = num() + oy;
+            if (isNaN(x)) break;
+            const p1 = (lastCmd === 'Q' || lastCmd === 'T') && last ? { x: 2 * cur.x - last.x, y: 2 * cur.y - last.y } : { ...cur };
+            quad(cur, p1, { x, y }, sub.pts);
+            last = p1; cur = { x, y };
+          } else if (C === 'A') {
+            const rx = num(), ry = num(), rot = num(), fa = flag(), fs = flag(), x = num() + ox, y = num() + oy;
+            if (isNaN(x)) break;
+            arc(cur, rx, ry, rot, fa, fs, x, y, sub.pts);
+            cur = { x, y };
+          } else break;
+          lastCmd = C;
+        }
+        return subs.filter(s => s.pts.length > 1);
+      };
+
+      const ellipsePts = (cx, cy, rx, ry, N = 56) => {
+        const pts = [];
+        for (let k = 0; k <= N; k++) {
+          const a = (k / N) * Math.PI * 2;
+          pts.push({ x: cx + rx * Math.cos(a), y: cy + ry * Math.sin(a) });
+        }
+        return pts;
+      };
+      const rectPts = (x, y, w, h, rx, ry) => {
+        rx = Math.min(rx || 0, w / 2); ry = Math.min(ry || rx || 0, h / 2);
+        if (!rx && !ry) return [{ x, y }, { x: x + w, y }, { x: x + w, y: y + h }, { x, y: y + h }, { x, y }];
+        const pts = [];
+        const corner = (cx, cy, a0) => {
+          for (let k = 0; k <= 6; k++) {
+            const a = a0 + (k / 6) * (Math.PI / 2);
+            pts.push({ x: cx + rx * Math.cos(a), y: cy + ry * Math.sin(a) });
+          }
+        };
+        corner(x + w - rx, y + ry, -Math.PI / 2);
+        corner(x + w - rx, y + h - ry, 0);
+        corner(x + rx, y + h - ry, Math.PI / 2);
+        corner(x + rx, y + ry, Math.PI);
+        pts.push({ ...pts[0] });
+        return pts;
+      };
+
+      const readStyle = (el, inh) => {
+        const st = { ...inh };
+        const set = (k, v) => { if (v !== undefined && v !== null && v !== '') st[k] = String(v).trim(); };
+        ['stroke', 'fill', 'stroke-width', 'stroke-dasharray'].forEach(k => set(k, el.getAttribute(k)));
+        const css = el.getAttribute('style');
+        if (css) css.split(';').forEach(pair => {
+          const idx = pair.indexOf(':');
+          if (idx > 0) {
+            const k = pair.slice(0, idx).trim();
+            if (['stroke', 'fill', 'stroke-width', 'stroke-dasharray'].includes(k)) set(k, pair.slice(idx + 1));
+          }
+        });
+        return st;
+      };
+
+      const parse = (svgText) => {
+        const doc = new DOMParser().parseFromString(svgText, 'image/svg+xml');
+        const root = doc.documentElement;
+        if (!root || root.nodeName.toLowerCase() !== 'svg' || doc.getElementsByTagName('parsererror').length) {
+          throw new Error('SVG inválido');
+        }
+        let vx = 0, vy = 0, vw = 100, vh = 100;
+        const vb = (root.getAttribute('viewBox') || '').split(/[\s,]+/).map(Number);
+        if (vb.length === 4 && vb.every(Number.isFinite) && vb[2] > 0 && vb[3] > 0) { [vx, vy, vw, vh] = vb; }
+        else {
+          const w = parseFloat(root.getAttribute('width')), h = parseFloat(root.getAttribute('height'));
+          if (w > 0 && h > 0) { vw = w; vh = h; }
+        }
+        const items = [];
+        const walk = (el, inh, M) => {
+          const tag = el.nodeName.toLowerCase();
+          if (['defs', 'clippath', 'mask', 'title', 'desc', 'style', 'metadata', 'symbol'].includes(tag)) return;
+          const st = readStyle(el, inh);
+          const m = mul(M, parseTransform(el.getAttribute('transform')));
+          if (tag === 'svg' || tag === 'g' || tag === 'a') {
+            for (const ch of el.children) walk(ch, st, m);
+            return;
+          }
+          let subs = [];
+          const f = (a, dflt = 0) => { const v = parseFloat(el.getAttribute(a)); return Number.isFinite(v) ? v : dflt; };
+          if (tag === 'path') subs = parsePathData(el.getAttribute('d') || '');
+          else if (tag === 'rect') subs = [{ pts: rectPts(f('x'), f('y'), f('width'), f('height'), f('rx'), f('ry')), closed: true }];
+          else if (tag === 'circle') subs = [{ pts: ellipsePts(f('cx'), f('cy'), f('r'), f('r')), closed: true }];
+          else if (tag === 'ellipse') subs = [{ pts: ellipsePts(f('cx'), f('cy'), f('rx'), f('ry')), closed: true }];
+          else if (tag === 'line') subs = [{ pts: [{ x: f('x1'), y: f('y1') }, { x: f('x2'), y: f('y2') }], closed: false }];
+          else if (tag === 'polyline' || tag === 'polygon') {
+            const nums = (el.getAttribute('points') || '').split(/[\s,]+/).filter(Boolean).map(Number);
+            const pts = [];
+            for (let k = 0; k + 1 < nums.length; k += 2) pts.push({ x: nums[k], y: nums[k + 1] });
+            if (tag === 'polygon' && pts.length) pts.push({ ...pts[0] });
+            subs = [{ pts, closed: tag === 'polygon' }];
+          } else return;
+          subs = subs.filter(s => s.pts.length > 1).map(s => ({ ...s, pts: s.pts.map(p => apply(m, p.x, p.y)) }));
+          if (!subs.length) return;
+          let stroke = st.stroke, fill = st.fill;
+          if (stroke === undefined && fill === undefined) { stroke = 'currentColor'; fill = 'none'; }
+          else if (fill === undefined) fill = 'none';
+          if ((stroke === undefined || stroke === 'none') && fill !== 'none') stroke = fill;
+          if (stroke === 'none' && fill === 'none') return;
+          const sw = parseFloat(st['stroke-width']);
+          const dash = (st['stroke-dasharray'] && st['stroke-dasharray'] !== 'none')
+            ? st['stroke-dasharray'].split(/[\s,]+/).map(Number).filter(Number.isFinite) : [];
+          items.push({ subs, stroke, fill, width: Number.isFinite(sw) ? sw : null, dash });
+        };
+        walk(root, {}, [1, 0, 0, 1, 0, 0]);
+        return { vx, vy, vw, vh, items };
+      };
+
+      const cache = new Map();
+      const getParsed = (svgText) => {
+        if (!cache.has(svgText)) cache.set(svgText, parse(svgText));
+        return cache.get(svgText);
+      };
+
+      // Constrói os grupos de traço prontos para o motor do lápis
+      const build = (svgText, W, H, defaultColor, userScale) => {
+        const P = getParsed(svgText);
+        const sx = W / P.vw, sy = H / P.vh, unit = Math.min(sx, sy);
+        const groups = [], styles = [], labels = [];
+        P.items.forEach((it, idx) => {
+          const col = (c) => (c === 'currentColor' ? defaultColor : c);
+          const wpx = it.width !== null ? Math.max(1.2, Math.min(40, it.width * unit)) : Math.max(3, 4 * userScale);
+          it.subs.forEach(s => {
+            const pts = s.pts.map(p => ({ x: (p.x - P.vx) * sx, y: (p.y - P.vy) * sy }));
+            pts.unitIndex = idx;
+            groups.push(pts);
+            styles.push({
+              stroke: col(it.stroke),
+              fill: it.fill === 'none' ? null : col(it.fill),
+              width: wpx,
+              dash: it.dash.map(v => Math.max(1, v * unit))
+            });
+          });
+          labels[idx] = `Parte ${idx + 1}`;
+        });
+        return { groups, styles, labels, count: P.items.length, aspect: P.vw / P.vh };
+      };
+
+      return { parse: getParsed, build };
+    })();
+
+    const SVG_PASTE_TILE = `<button class="svg-paste-tile p-2 rounded-xl bg-[#1b1b1f] hover:bg-[#25252e] border border-dashed border-amber-400/50 hover:border-amber-400 flex flex-col items-center justify-center gap-1.5 transition active:scale-95"><span class="w-9 h-9 flex items-center justify-center text-amber-300 text-2xl leading-none">+</span><span class="text-[10px] font-medium text-amber-200 text-center leading-tight">Colar SVG</span></button>`;
+    const DRAWING_LIBRARY = [{"id": "barco", "label": "Barco", "color": "#d6a25b", "w": 260, "h": 234, "svg": "<svg viewBox=\"0 0 200 180\"><path d=\"M100 20 V122\" stroke=\"#d6a25b\" stroke-width=\"3\"/><polygon points=\"94,28 94,118 36,118\" fill=\"rgba(226,232,240,.22)\" stroke=\"#e5e7eb\" stroke-width=\"3\"/><polygon points=\"106,40 106,118 160,118\" fill=\"rgba(226,232,240,.22)\" stroke=\"#e5e7eb\" stroke-width=\"3\"/><path d=\"M26 124 H174 L154 152 H46 Z\" fill=\"#7a5232\" stroke=\"#d6a25b\" stroke-width=\"3\"/><path d=\"M10 164 l14 -8 l14 8 l14 -8 l14 8 l14 -8 l14 8 l14 -8 l14 8 l14 -8 l14 8 l14 -8 l14 8\" stroke=\"#60a5fa\" stroke-width=\"3\"/></svg>"}, {"id": "estrela", "label": "Estrela", "color": "#fbbf24", "w": 110, "h": 110, "svg": "<svg viewBox=\"0 0 100 100\"><polygon points=\"50.0,7.0 61.2,37.6 93.7,38.8 68.1,58.9 77.0,90.2 50.0,72.0 23.0,90.2 31.9,58.9 6.3,38.8 38.8,37.6\" fill=\"#b8862b\" stroke=\"#fbbf24\" stroke-width=\"4\"/></svg>"}, {"id": "sol", "label": "Sol", "color": "#fbbf24", "w": 130, "h": 130, "svg": "<svg viewBox=\"0 0 120 120\"><circle cx=\"60\" cy=\"60\" r=\"22\" fill=\"#b8862b\" stroke=\"#fbbf24\" stroke-width=\"3\"/><path d=\"M92.0 60.0 L108.0 60.0\" stroke=\"#fbbf24\" stroke-width=\"3\"/><path d=\"M82.6 82.6 L93.9 93.9\" stroke=\"#fbbf24\" stroke-width=\"3\"/><path d=\"M60.0 92.0 L60.0 108.0\" stroke=\"#fbbf24\" stroke-width=\"3\"/><path d=\"M37.4 82.6 L26.1 93.9\" stroke=\"#fbbf24\" stroke-width=\"3\"/><path d=\"M28.0 60.0 L12.0 60.0\" stroke=\"#fbbf24\" stroke-width=\"3\"/><path d=\"M37.4 37.4 L26.1 26.1\" stroke=\"#fbbf24\" stroke-width=\"3\"/><path d=\"M60.0 28.0 L60.0 12.0\" stroke=\"#fbbf24\" stroke-width=\"3\"/><path d=\"M82.6 37.4 L93.9 26.1\" stroke=\"#fbbf24\" stroke-width=\"3\"/></svg>"}, {"id": "orbita", "label": "Órbita do planeta", "color": "#94a3b8", "w": 340, "h": 204, "svg": "<svg viewBox=\"0 0 300 180\"><ellipse cx=\"150\" cy=\"90\" rx=\"138\" ry=\"80\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"2.5\" stroke-dasharray=\"8 6\"/><circle cx=\"95\" cy=\"90\" r=\"20\" fill=\"#b8862b\" stroke=\"#fbbf24\" stroke-width=\"3\"/><path d=\"M123.0 90.0 L135.0 90.0\" stroke=\"#fbbf24\" stroke-width=\"2.5\"/><path d=\"M114.8 109.8 L123.3 118.3\" stroke=\"#fbbf24\" stroke-width=\"2.5\"/><path d=\"M95.0 118.0 L95.0 130.0\" stroke=\"#fbbf24\" stroke-width=\"2.5\"/><path d=\"M75.2 109.8 L66.7 118.3\" stroke=\"#fbbf24\" stroke-width=\"2.5\"/><path d=\"M67.0 90.0 L55.0 90.0\" stroke=\"#fbbf24\" stroke-width=\"2.5\"/><path d=\"M75.2 70.2 L66.7 61.7\" stroke=\"#fbbf24\" stroke-width=\"2.5\"/><path d=\"M95.0 62.0 L95.0 50.0\" stroke=\"#fbbf24\" stroke-width=\"2.5\"/><path d=\"M114.8 70.2 L123.3 61.7\" stroke=\"#fbbf24\" stroke-width=\"2.5\"/><circle cx=\"262\" cy=\"90\" r=\"9\" fill=\"#fb923c\" stroke=\"#fb923c\" stroke-width=\"2\"/></svg>"}, {"id": "calculadora", "label": "Calculadora", "color": "#e5e7eb", "w": 130, "h": 173, "svg": "<svg viewBox=\"0 0 120 160\"><rect x=\"6\" y=\"4\" width=\"108\" height=\"152\" rx=\"10\" fill=\"#2b2f36\" stroke=\"#6b7280\" stroke-width=\"2.5\"/><rect x=\"16\" y=\"14\" width=\"88\" height=\"26\" rx=\"3\" fill=\"#bbf7a3\" stroke=\"#86efac\" stroke-width=\"2\"/><rect x=\"16\" y=\"52\" width=\"19\" height=\"15\" rx=\"2\" fill=\"#fb923c\" stroke=\"#fb923c\" stroke-width=\"1.5\"/><rect x=\"39\" y=\"52\" width=\"19\" height=\"15\" rx=\"2\" fill=\"#fb923c\" stroke=\"#fb923c\" stroke-width=\"1.5\"/><rect x=\"62\" y=\"52\" width=\"19\" height=\"15\" rx=\"2\" fill=\"#e5e7eb\" stroke=\"#e5e7eb\" stroke-width=\"1.5\"/><rect x=\"85\" y=\"52\" width=\"19\" height=\"15\" rx=\"2\" fill=\"#e5e7eb\" stroke=\"#e5e7eb\" stroke-width=\"1.5\"/><rect x=\"16\" y=\"72\" width=\"19\" height=\"15\" rx=\"2\" fill=\"#e5e7eb\" stroke=\"#e5e7eb\" stroke-width=\"1.5\"/><rect x=\"39\" y=\"72\" width=\"19\" height=\"15\" rx=\"2\" fill=\"#e5e7eb\" stroke=\"#e5e7eb\" stroke-width=\"1.5\"/><rect x=\"62\" y=\"72\" width=\"19\" height=\"15\" rx=\"2\" fill=\"#e5e7eb\" stroke=\"#e5e7eb\" stroke-width=\"1.5\"/><rect x=\"85\" y=\"72\" width=\"19\" height=\"15\" rx=\"2\" fill=\"#e5e7eb\" stroke=\"#e5e7eb\" stroke-width=\"1.5\"/><rect x=\"16\" y=\"92\" width=\"19\" height=\"15\" rx=\"2\" fill=\"#e5e7eb\" stroke=\"#e5e7eb\" stroke-width=\"1.5\"/><rect x=\"39\" y=\"92\" width=\"19\" height=\"15\" rx=\"2\" fill=\"#e5e7eb\" stroke=\"#e5e7eb\" stroke-width=\"1.5\"/><rect x=\"62\" y=\"92\" width=\"19\" height=\"15\" rx=\"2\" fill=\"#e5e7eb\" stroke=\"#e5e7eb\" stroke-width=\"1.5\"/><rect x=\"85\" y=\"92\" width=\"19\" height=\"15\" rx=\"2\" fill=\"#e5e7eb\" stroke=\"#e5e7eb\" stroke-width=\"1.5\"/><rect x=\"16\" y=\"112\" width=\"19\" height=\"15\" rx=\"2\" fill=\"#e5e7eb\" stroke=\"#e5e7eb\" stroke-width=\"1.5\"/><rect x=\"39\" y=\"112\" width=\"19\" height=\"15\" rx=\"2\" fill=\"#e5e7eb\" stroke=\"#e5e7eb\" stroke-width=\"1.5\"/><rect x=\"62\" y=\"112\" width=\"19\" height=\"15\" rx=\"2\" fill=\"#e5e7eb\" stroke=\"#e5e7eb\" stroke-width=\"1.5\"/><rect x=\"85\" y=\"112\" width=\"19\" height=\"15\" rx=\"2\" fill=\"#e5e7eb\" stroke=\"#e5e7eb\" stroke-width=\"1.5\"/><rect x=\"16\" y=\"132\" width=\"19\" height=\"15\" rx=\"2\" fill=\"#e5e7eb\" stroke=\"#e5e7eb\" stroke-width=\"1.5\"/><rect x=\"39\" y=\"132\" width=\"19\" height=\"15\" rx=\"2\" fill=\"#e5e7eb\" stroke=\"#e5e7eb\" stroke-width=\"1.5\"/><rect x=\"62\" y=\"132\" width=\"19\" height=\"15\" rx=\"2\" fill=\"#e5e7eb\" stroke=\"#e5e7eb\" stroke-width=\"1.5\"/><rect x=\"85\" y=\"132\" width=\"19\" height=\"15\" rx=\"2\" fill=\"#e5e7eb\" stroke=\"#e5e7eb\" stroke-width=\"1.5\"/></svg>"}, {"id": "calculadora_x", "label": "Calculadora proibida", "color": "#e5e7eb", "w": 130, "h": 173, "svg": "<svg viewBox=\"0 0 120 160\"><rect x=\"6\" y=\"4\" width=\"108\" height=\"152\" rx=\"10\" fill=\"#2b2f36\" stroke=\"#6b7280\" stroke-width=\"2.5\"/><rect x=\"16\" y=\"14\" width=\"88\" height=\"26\" rx=\"3\" fill=\"#bbf7a3\" stroke=\"#86efac\" stroke-width=\"2\"/><rect x=\"16\" y=\"52\" width=\"19\" height=\"15\" rx=\"2\" fill=\"#fb923c\" stroke=\"#fb923c\" stroke-width=\"1.5\"/><rect x=\"39\" y=\"52\" width=\"19\" height=\"15\" rx=\"2\" fill=\"#fb923c\" stroke=\"#fb923c\" stroke-width=\"1.5\"/><rect x=\"62\" y=\"52\" width=\"19\" height=\"15\" rx=\"2\" fill=\"#e5e7eb\" stroke=\"#e5e7eb\" stroke-width=\"1.5\"/><rect x=\"85\" y=\"52\" width=\"19\" height=\"15\" rx=\"2\" fill=\"#e5e7eb\" stroke=\"#e5e7eb\" stroke-width=\"1.5\"/><rect x=\"16\" y=\"72\" width=\"19\" height=\"15\" rx=\"2\" fill=\"#e5e7eb\" stroke=\"#e5e7eb\" stroke-width=\"1.5\"/><rect x=\"39\" y=\"72\" width=\"19\" height=\"15\" rx=\"2\" fill=\"#e5e7eb\" stroke=\"#e5e7eb\" stroke-width=\"1.5\"/><rect x=\"62\" y=\"72\" width=\"19\" height=\"15\" rx=\"2\" fill=\"#e5e7eb\" stroke=\"#e5e7eb\" stroke-width=\"1.5\"/><rect x=\"85\" y=\"72\" width=\"19\" height=\"15\" rx=\"2\" fill=\"#e5e7eb\" stroke=\"#e5e7eb\" stroke-width=\"1.5\"/><rect x=\"16\" y=\"92\" width=\"19\" height=\"15\" rx=\"2\" fill=\"#e5e7eb\" stroke=\"#e5e7eb\" stroke-width=\"1.5\"/><rect x=\"39\" y=\"92\" width=\"19\" height=\"15\" rx=\"2\" fill=\"#e5e7eb\" stroke=\"#e5e7eb\" stroke-width=\"1.5\"/><rect x=\"62\" y=\"92\" width=\"19\" height=\"15\" rx=\"2\" fill=\"#e5e7eb\" stroke=\"#e5e7eb\" stroke-width=\"1.5\"/><rect x=\"85\" y=\"92\" width=\"19\" height=\"15\" rx=\"2\" fill=\"#e5e7eb\" stroke=\"#e5e7eb\" stroke-width=\"1.5\"/><rect x=\"16\" y=\"112\" width=\"19\" height=\"15\" rx=\"2\" fill=\"#e5e7eb\" stroke=\"#e5e7eb\" stroke-width=\"1.5\"/><rect x=\"39\" y=\"112\" width=\"19\" height=\"15\" rx=\"2\" fill=\"#e5e7eb\" stroke=\"#e5e7eb\" stroke-width=\"1.5\"/><rect x=\"62\" y=\"112\" width=\"19\" height=\"15\" rx=\"2\" fill=\"#e5e7eb\" stroke=\"#e5e7eb\" stroke-width=\"1.5\"/><rect x=\"85\" y=\"112\" width=\"19\" height=\"15\" rx=\"2\" fill=\"#e5e7eb\" stroke=\"#e5e7eb\" stroke-width=\"1.5\"/><rect x=\"16\" y=\"132\" width=\"19\" height=\"15\" rx=\"2\" fill=\"#e5e7eb\" stroke=\"#e5e7eb\" stroke-width=\"1.5\"/><rect x=\"39\" y=\"132\" width=\"19\" height=\"15\" rx=\"2\" fill=\"#e5e7eb\" stroke=\"#e5e7eb\" stroke-width=\"1.5\"/><rect x=\"62\" y=\"132\" width=\"19\" height=\"15\" rx=\"2\" fill=\"#e5e7eb\" stroke=\"#e5e7eb\" stroke-width=\"1.5\"/><rect x=\"85\" y=\"132\" width=\"19\" height=\"15\" rx=\"2\" fill=\"#e5e7eb\" stroke=\"#e5e7eb\" stroke-width=\"1.5\"/><path d=\"M8 8 L112 152\" stroke=\"#f43f5e\" stroke-width=\"6\"/><path d=\"M112 8 L8 152\" stroke=\"#f43f5e\" stroke-width=\"6\"/></svg>"}, {"id": "seta_tracejada", "label": "Seta curva tracejada", "color": "#60a5fa", "w": 200, "h": 125, "svg": "<svg viewBox=\"0 0 160 100\"><path d=\"M10 90 C60 80 120 60 140 14\" stroke=\"#60a5fa\" stroke-width=\"3\" stroke-dasharray=\"7 6\"/><path d=\"M126 18 L141 12 L146 28\" stroke=\"#60a5fa\" stroke-width=\"3\"/></svg>"}, {"id": "lupa", "label": "Lupa", "color": "#38bdf8", "w": 120, "h": 120, "svg": "<svg viewBox=\"0 0 100 100\"><circle cx=\"42\" cy=\"42\" r=\"26\" fill=\"rgba(56,189,248,.14)\" stroke=\"#38bdf8\" stroke-width=\"5\"/><path d=\"M61 61 L88 88\" stroke=\"#d6a25b\" stroke-width=\"8\"/></svg>"}, {"id": "lampada", "label": "Lâmpada", "color": "#facc15", "w": 110, "h": 143, "svg": "<svg viewBox=\"0 0 100 130\"><path d=\"M50 8 C24 8 12 28 12 46 C12 62 24 70 30 82 L70 82 C76 70 88 62 88 46 C88 28 76 8 50 8 Z\" fill=\"rgba(250,204,21,.25)\" stroke=\"#facc15\" stroke-width=\"4\"/><path d=\"M32 94 H68\" stroke=\"#e5e7eb\" stroke-width=\"4\"/><path d=\"M36 106 H64\" stroke=\"#e5e7eb\" stroke-width=\"4\"/><path d=\"M44 118 H56\" stroke=\"#e5e7eb\" stroke-width=\"4\"/><path d=\"M42 60 L50 48 L58 60\" stroke=\"#fde047\" stroke-width=\"3\"/></svg>"}, {"id": "livro", "label": "Livro", "color": "#e5e7eb", "w": 180, "h": 129, "svg": "<svg viewBox=\"0 0 140 100\"><path d=\"M70 18 C50 8 24 8 8 14 V82 C24 76 50 76 70 86 Z\" fill=\"rgba(255,255,255,.1)\" stroke=\"#e5e7eb\" stroke-width=\"3\"/><path d=\"M70 18 C90 8 116 8 132 14 V82 C116 76 90 76 70 86 Z\" fill=\"rgba(255,255,255,.1)\" stroke=\"#e5e7eb\" stroke-width=\"3\"/><path d=\"M20 32 C32 30 44 32 56 36\" stroke=\"#94a3b8\" stroke-width=\"2.5\"/><path d=\"M20 46 C32 44 44 46 56 50\" stroke=\"#94a3b8\" stroke-width=\"2.5\"/><path d=\"M84 36 C96 32 108 30 120 32\" stroke=\"#94a3b8\" stroke-width=\"2.5\"/></svg>"}, {"id": "check", "label": "Certo", "color": "#4ade80", "w": 120, "h": 120, "svg": "<svg viewBox=\"0 0 100 100\"><circle cx=\"50\" cy=\"50\" r=\"40\" fill=\"rgba(74,222,128,.12)\" stroke=\"#4ade80\" stroke-width=\"5\"/><path d=\"M28 52 L44 68 L74 34\" stroke=\"#4ade80\" stroke-width=\"8\"/></svg>"}, {"id": "coracao", "label": "Coração", "color": "#fb7185", "w": 130, "h": 117, "svg": "<svg viewBox=\"0 0 100 90\"><path d=\"M50 82 C10 54 4 28 22 16 C36 8 48 16 50 26 C52 16 64 8 78 16 C96 28 90 54 50 82 Z\" fill=\"rgba(244,63,94,.35)\" stroke=\"#fb7185\" stroke-width=\"4\"/></svg>"}];
+
+    /**
+     * =========================================================================
      * 4. INFINITO 3D STUDIO ENGINE (v5.1 COMPLETE)
      * =========================================================================
      */
@@ -1706,6 +2475,8 @@
             { id: 'cartesian_axes', label: 'Plano Cartesiano', color: '#4ade80', svg: '<path d="M12 21V3m0 0l-3 3m3-3l3 3M3 12h18m0 0l-3-3m3 3l-3 3" />' }
           ]
         };
+
+        this.shapeCatalog.desenhos = DRAWING_LIBRARY.map(d => ({ id: d.id, label: d.label, color: d.color, svg: '', drawing: { svg: d.svg, w: d.w, h: d.h } }));
 
         this.state = {
           fps: 30,
@@ -1865,6 +2636,10 @@
           }
           this.lastFrameTimestamp = null;
         });
+        this._lastInputTs = performance.now();
+        this._lastRenderTs = 0;
+        ['pointerdown', 'pointermove', 'pointerup', 'keydown', 'input', 'change', 'wheel', 'touchstart', 'touchmove', 'click']
+          .forEach(ev => window.addEventListener(ev, () => { this._lastInputTs = performance.now(); }, { capture: true, passive: true }));
         requestAnimationFrame((ts) => this.loop(ts));
       }
 
@@ -1907,7 +2682,10 @@
         const kfs = clip.keyframes;
         if (!Array.isArray(kfs) || kfs.length === 0) return base;
 
-        const sorted = [...kfs].sort((a, b) => a.time - b.time);
+        let sorted = kfs;
+        for (let ki = 1; ki < kfs.length; ki++) {
+          if (kfs[ki].time < kfs[ki - 1].time) { sorted = [...kfs].sort((a, b) => a.time - b.time); break; }
+        }
         if (localT <= sorted[0].time) {
           return { ...sorted[0] };
         }
@@ -2282,12 +3060,19 @@
       }
 
       getCompiledClip(clip) {
+        if (clip.kind === 'drawing') {
+          return this.compileDrawing(clip);
+        }
         if (clip.kind === 'shape') {
           return this.compileShapeStrokes(clip);
         }
         if (clip.kind === 'image') {
-          const w = 240 * clip.scale;
-          const h = 180 * clip.scale;
+          const srcImg = this.imageCache.get(clip.id);
+          const nw = (srcImg && (srcImg.naturalWidth || srcImg.width)) || 240;
+          const nh = (srcImg && (srcImg.naturalHeight || srcImg.height)) || 180;
+          const fit = Math.min(1, ((this.logicalW || 1280) * 0.8) / nw, ((this.logicalH || 720) * 0.8) / nh);
+          const w = nw * fit * clip.scale;
+          const h = nh * fit * clip.scale;
           return {
             metrics: { width: w, height: h, ascent: h },
             strokeInfos: [],
@@ -2307,6 +3092,142 @@
             metrics: compiled.metrics,
             strokeInfos,
             glyphUnits: compiled.glyphUnits,
+            totalLen
+          });
+        }
+        return this.compiledCache.get(key);
+      }
+
+      createDrawingFromSvg(svgText) {
+        let raw = String(svgText || '').trim();
+        raw = raw.replace(/^```[a-zA-Z]*\s*/, '').replace(/```\s*$/, '').trim();
+        if (raw && !/^(<\?xml|<svg)/i.test(raw)) {
+          const found = raw.match(/<svg[\s\S]*<\/svg>/i);
+          if (found) raw = found[0];
+          else if (/<(!doctype|html|head|body|script)\b/i.test(raw)) {
+            throw new Error('isto é um código HTML/JavaScript, não um desenho. Cole o código que começa com <svg ...> e termina com </svg>');
+          }
+        }
+        if (!raw) throw new Error('Cole o código SVG primeiro');
+        if (raw.length > 2000000) throw new Error('SVG muito grande (máximo 2 MB)');
+        const P = SvgDrawingKit.parse(raw);
+        if (!P.items.length) throw new Error('O SVG não tem formas desenháveis (path, rect, circle, ellipse, line, polyline, polygon)');
+        const maxSide = 340;
+        const aspect = P.vw / P.vh;
+        const wpx = aspect >= 1 ? maxSide : Math.round(maxSide * aspect);
+        const hpx = aspect >= 1 ? Math.round(maxSide / aspect) : maxSide;
+        const probe = this.compileDrawing({ id: '__svgprobe', kind: 'drawing', scale: 1, drawW: wpx, drawH: hpx, drawing: { svg: raw }, color: '#ffffff' });
+        const pen = Math.min(8, Math.max(2, probe.totalLen / 260));
+        const warn = /<(text|image|foreignObject|use)\b/i.test(raw);
+        const target = this.editingShapeClipId ? this.state.clips.find(c => c.id === this.editingShapeClipId) : null;
+        if (target) {
+          target.kind = 'drawing';
+          delete target.shapeType;
+          target.drawing = { svg: raw };
+          target.drawW = wpx;
+          target.drawH = hpx;
+          target.latex = 'Desenho SVG';
+          target.symbolColors = {};
+          target.animIn = { ...target.animIn, duration: Number(pen.toFixed(2)) };
+          this.compiledCache.clear();
+        } else {
+          this.state.clips.push({
+            id: 'drawing-' + Date.now(),
+            kind: 'drawing',
+            drawing: { svg: raw },
+            drawW: wpx,
+            drawH: hpx,
+            track: 'overlay',
+            lane: 0,
+            start: this.state.currentTime,
+            duration: Number((pen + 2).toFixed(2)),
+            latex: 'Desenho SVG',
+            color: '#ffffff',
+            symbolColors: {},
+            x: 0.5,
+            y: 0.5,
+            scale: 1.0,
+            opacity: 1.0,
+            keyframes: [],
+            writeWithPencil: true,
+            writingStyle: 'continuous',
+            animIn: { id: 'pencil', label: 'Escrita Lápis', duration: Number(pen.toFixed(2)) },
+            animOut: { id: 'none', label: 'Nenhum', duration: 0.5 },
+            animCombo: { id: 'none', label: 'Nenhum', duration: 1.0 },
+            animLoop: { id: 'none', label: 'Nenhum', duration: 1.2 },
+            transitionAfter: 'none'
+          });
+          this.state.selectedClipId = this.state.clips[this.state.clips.length - 1].id;
+        }
+        this.dirtyOrder = true;
+        this.saveSnapshot();
+        this.rebuildTimelineDOM();
+        this.renderBottomToolbar();
+        return { parts: P.items.length, warn };
+      }
+
+      openSvgPasteModal() {
+        const modal = document.getElementById('svgPasteModal');
+        const input = document.getElementById('svgPasteInput');
+        const status = document.getElementById('svgPasteStatus');
+        if (!this._svgModalBound) {
+          this._svgModalBound = true;
+          const close = () => modal.classList.add('hidden');
+          document.getElementById('btnCloseSvgPaste').addEventListener('click', close);
+          document.getElementById('btnCancelSvgPaste').addEventListener('click', close);
+          document.getElementById('svgFileInput').addEventListener('change', (e) => {
+            const f = e.target.files && e.target.files[0];
+            if (!f) return;
+            const reader = new FileReader();
+            reader.onload = () => { input.value = String(reader.result || ''); status.textContent = `Arquivo ${f.name} carregado. Toque em Desenhar.`; status.className = 'text-[11px] mt-2 min-h-[16px] text-emerald-300'; };
+            reader.readAsText(f);
+            e.target.value = '';
+          });
+          document.getElementById('btnConfirmSvgPaste').addEventListener('click', () => {
+            try {
+              const r = this.createDrawingFromSvg(input.value);
+              close();
+              document.getElementById('shapesLibraryDrawer').classList.add('hidden');
+              this.showToast(r.warn ? `Desenho adicionado (${r.parts} partes). Textos e imagens do SVG não são desenhados` : `Desenho adicionado (${r.parts} partes)`);
+            } catch (err) {
+              status.textContent = 'Não foi possível desenhar: ' + err.message;
+              status.className = 'text-[11px] mt-2 min-h-[16px] text-rose-400';
+            }
+          });
+        }
+        status.textContent = '';
+        status.className = 'text-[11px] mt-2 min-h-[16px] text-zinc-400';
+        modal.classList.remove('hidden');
+        input.focus();
+      }
+
+      compileDrawing(clip) {
+        const scaleKey = Number(clip.scale.toFixed(3));
+        const dw = Number(clip.drawW) > 0 ? Number(clip.drawW) : 260;
+        const dh = Number(clip.drawH) > 0 ? Number(clip.drawH) : 200;
+        const svgText = (clip.drawing && clip.drawing.svg) || '';
+        let hsh = 0;
+        for (let i = 0; i < svgText.length; i++) hsh = (hsh * 31 + svgText.charCodeAt(i)) | 0;
+        const key = `${clip.id}|drawing|${scaleKey}|${dw}x${dh}|${svgText.length}|${hsh}|${clip.color}`;
+        if (!this.compiledCache.has(key)) {
+          const W = dw * scaleKey, H = dh * scaleKey;
+          let built;
+          try {
+            built = SvgDrawingKit.build(svgText, W, H, clip.color || '#ffffff', scaleKey);
+          } catch (err) {
+            built = { groups: [], styles: [], labels: [], count: 0 };
+          }
+          const { strokeInfos, totalLen } = this.buildBakedStrokeInfos(built.groups);
+          strokeInfos.forEach((si, k) => { si.style = built.styles[k]; });
+          const units = [];
+          for (let u = 0; u < built.count; u++) {
+            units.push({ char: `part_${u}`, displayLabel: `Parte ${u + 1}`, strokes: [] });
+          }
+          built.groups.forEach(g => { if (units[g.unitIndex]) units[g.unitIndex].strokes.push(g); });
+          this.compiledCache.set(key, {
+            metrics: { width: W, height: H, ascent: H },
+            strokeInfos,
+            glyphUnits: units,
             totalLen
           });
         }
@@ -3059,7 +3980,7 @@
             break;
           case 'edit':
             if (clip && clip.kind === 'latex') this.openLatexModal(clip);
-            else if (clip && clip.kind === 'shape') this.openShapesLibraryDrawer(clip);
+            else if (clip && (clip.kind === 'shape' || clip.kind === 'drawing')) this.openShapesLibraryDrawer(clip);
             break;
           case 'color':
             if (clip) {
@@ -3298,6 +4219,7 @@
        * ------------------------------------------------------------------- */
       openShapesLibraryDrawer(existingClip = null) {
         this.editingShapeClipId = existingClip ? existingClip.id : null;
+        if (existingClip && existingClip.kind === 'drawing') this.state.activeShapeCategory = 'desenhos';
         document.getElementById('shapesLibraryDrawer').classList.remove('hidden');
         this.renderShapesLibraryGrid();
       }
@@ -3313,14 +4235,19 @@
 
         const items = this.shapeCatalog[cat] || [];
         const grid = document.getElementById('shapesLibraryGrid');
-        grid.innerHTML = items.map(item => `
+        grid.innerHTML = (cat === 'desenhos' ? SVG_PASTE_TILE : '') + items.map(item => `
           <button data-shape-id="${item.id}" data-shape-label="${item.label}" data-shape-color="${item.color}" class="shape-preset-btn p-2 rounded-xl bg-[#1b1b1f] hover:bg-[#25252e] border border-white/10 hover:border-amber-400/60 flex flex-col items-center justify-center gap-1.5 transition active:scale-95">
-            <svg class="w-8 h-8" style="color:${item.color}" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+            ${item.drawing
+              ? `<span class="inline-block w-9 h-9" style="color:${item.color}">${item.drawing.svg.replace('<svg ', '<svg style="width:100%;height:100%" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" ')}</span>`
+              : `<svg class="w-8 h-8" style="color:${item.color}" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
               ${item.svg}
-            </svg>
+            </svg>`}
             <span class="text-[10px] font-medium text-zinc-200 text-center leading-tight line-clamp-2">${item.label}</span>
           </button>
         `).join('');
+
+        const pasteTile = grid.querySelector('.svg-paste-tile');
+        if (pasteTile) pasteTile.addEventListener('click', () => this.openSvgPasteModal());
 
         grid.querySelectorAll('.shape-preset-btn').forEach(btn => {
           btn.addEventListener('click', () => {
@@ -3331,7 +4258,18 @@
             if (this.editingShapeClipId) {
               const target = this.state.clips.find(c => c.id === this.editingShapeClipId);
               if (target) {
-                target.shapeType = shapeId;
+                const presetItem = items.find(x => x.id === shapeId);
+                if (presetItem && presetItem.drawing) {
+                  target.kind = 'drawing';
+                  target.drawing = { svg: presetItem.drawing.svg };
+                  target.drawW = presetItem.drawing.w;
+                  target.drawH = presetItem.drawing.h;
+                  delete target.shapeType;
+                } else {
+                  target.kind = 'shape';
+                  delete target.drawing; delete target.drawW; delete target.drawH;
+                  target.shapeType = shapeId;
+                }
                 target.latex = shapeLabel;
                 target.color = shapeColor;
                 target.symbolColors = {};
@@ -3340,14 +4278,19 @@
                 this.rebuildTimelineDOM();
               }
             } else {
+              const presetNew = items.find(x => x.id === shapeId);
+              const isDrawingNew = !!(presetNew && presetNew.drawing);
               const newClip = {
-                id: 'shape-' + Date.now(),
-                kind: 'shape',
-                shapeType: shapeId,
+                id: (isDrawingNew ? 'drawing-' : 'shape-') + Date.now(),
+                kind: isDrawingNew ? 'drawing' : 'shape',
+                shapeType: isDrawingNew ? undefined : shapeId,
+                drawing: isDrawingNew ? { svg: presetNew.drawing.svg } : undefined,
+                drawW: isDrawingNew ? presetNew.drawing.w : undefined,
+                drawH: isDrawingNew ? presetNew.drawing.h : undefined,
                 track: 'overlay',
                 lane: 0,
                 start: this.state.currentTime,
-                duration: 4.0,
+                duration: isDrawingNew ? 5.0 : 4.0,
                 latex: shapeLabel,
                 color: shapeColor,
                 symbolColors: {},
@@ -3358,7 +4301,7 @@
                 keyframes: [],
                 writeWithPencil: true,
                 writingStyle: 'continuous',
-                animIn: { id: 'pencil', label: 'Escrita Lápis', duration: 1.8 },
+                animIn: { id: 'pencil', label: 'Escrita Lápis', duration: isDrawingNew ? 3.0 : 1.8 },
                 animOut: { id: 'none', label: 'Nenhum', duration: 0.5 },
                 animCombo: { id: 'none', label: 'Nenhum', duration: 1.0 },
                 animLoop: { id: 'none', label: 'Nenhum', duration: 1.2 },
@@ -3573,7 +4516,20 @@
         const img = new Image();
         img.onload = () => {
           const id = 'img-' + Date.now();
-          this.imageCache.set(id, img);
+          let source = img;
+          const bigSide = Math.max(img.naturalWidth, img.naturalHeight);
+          if (bigSide > 2048) {
+            const k = 2048 / bigSide;
+            const cv = document.createElement('canvas');
+            cv.width = Math.max(1, Math.round(img.naturalWidth * k));
+            cv.height = Math.max(1, Math.round(img.naturalHeight * k));
+            const c2 = cv.getContext('2d');
+            c2.imageSmoothingEnabled = true;
+            c2.imageSmoothingQuality = 'high';
+            c2.drawImage(img, 0, 0, cv.width, cv.height);
+            source = cv;
+          }
+          this.imageCache.set(id, source);
           const newClip = {
             id,
             kind: 'image',
@@ -3678,7 +4634,16 @@
             { id: 'pop', label: 'Pop Elástico', icon: '✦' },
             { id: 'slide_up', label: 'Subir', icon: '↑' },
             { id: 'slide_left', label: 'Slide Esq', icon: '←' },
-            { id: 'slide_right', label: 'Slide Dir', icon: '→' }
+            { id: 'slide_right', label: 'Slide Dir', icon: '→' },
+            { id: 'typing', label: 'Digitando', icon: '⌨' },
+            { id: 'burst', label: 'Estouro', icon: '✸' },
+            { id: 'spin', label: 'Giro', icon: '↻' },
+            { id: 'flip', label: 'Virar', icon: '⇋' },
+            { id: 'drop', label: 'Queda', icon: '⤓' },
+            { id: 'wipe', label: 'Varredura', icon: '▤' },
+            { id: 'glitch', label: 'Tremor', icon: '≋' },
+            { id: 'swing', label: 'Balanço', icon: '⌇' },
+            { id: 'zoom_in_2', label: 'Aproximar', icon: '⊖' }
           ],
           saida: [
             { id: 'none', label: 'Sem Saída', icon: '⚡' },
@@ -3790,7 +4755,7 @@
             } else {
               if (Number(currentAnimObj.duration) <= 0.05) {
                 currentAnimObj.duration = cat === 'entrada'
-                  ? (chosenId === 'pencil' ? Math.min(2.4, Math.max(0.6, clip.duration * 0.7)) : 0.6)
+                  ? (chosenId === 'pencil' ? Math.min(2.4, Math.max(0.6, clip.duration * 0.7)) : (chosenId === 'typing' ? Math.min(3, Math.max(0.8, String(clip.latex || '').length * 0.07)) : 0.6))
                   : 0.5;
               }
               if (cat === 'entrada') {
@@ -3998,6 +4963,7 @@
           let alpha = kfTransform.opacity !== undefined ? kfTransform.opacity : 1;
           let scaleMult = clip.scale > 0 ? kfTransform.scale / clip.scale : 1;
           let offsetX = 0, offsetY = 0, rotation = 0, drawProgress = 1;
+          let scaleXMult = 1, typingProgress = null, revealFrac = null, burstP = null;
           if (clip.animIn.id === 'pencil' && clip.writeWithPencil && Number(clip.animIn.duration) > 0) {
             const win = sequentialWindows.get(clip.id);
             const effStart = win ? win.start : clip.start;
@@ -4026,6 +4992,47 @@
                 alpha *= Math.min(1, pIn * 3);
                 break;
               }
+              case 'typing': typingProgress = pIn; break;
+              case 'wipe': revealFrac = pIn; break;
+              case 'burst': {
+                const c1 = 2.9, c3 = c1 + 1;
+                const back = 1 + c3 * Math.pow(pIn - 1, 3) + c1 * Math.pow(pIn - 1, 2);
+                scaleMult *= Math.max(0.01, back);
+                alpha *= Math.min(1, pIn * 4);
+                burstP = pIn;
+                break;
+              }
+              case 'spin':
+                rotation += -(1 - easeOut) * Math.PI * 2;
+                scaleMult *= (0.25 + 0.75 * easeOut);
+                alpha *= Math.min(1, pIn * 3);
+                break;
+              case 'flip':
+                scaleXMult = Math.max(0.02, easeOut);
+                alpha *= Math.min(1, pIn * 3);
+                break;
+              case 'drop': {
+                let bounce;
+                if (pIn < 1 / 2.75) bounce = 7.5625 * pIn * pIn;
+                else if (pIn < 2 / 2.75) { const q = pIn - 1.5 / 2.75; bounce = 7.5625 * q * q + 0.75; }
+                else if (pIn < 2.5 / 2.75) { const q = pIn - 2.25 / 2.75; bounce = 7.5625 * q * q + 0.9375; }
+                else { const q = pIn - 2.625 / 2.75; bounce = 7.5625 * q * q + 0.984375; }
+                offsetY -= (1 - bounce) * h * 0.45;
+                alpha *= Math.min(1, pIn * 5);
+                break;
+              }
+              case 'glitch': {
+                const j = 1 - pIn;
+                offsetX += Math.sin(localT * 83.0) * j * w * 0.03;
+                offsetY += Math.sin(localT * 61.0 + 1.3) * j * h * 0.015;
+                alpha *= (Math.sin(localT * 55.0) > -0.2 || pIn > 0.85) ? Math.min(1, pIn * 4 + 0.3) : 0.2;
+                break;
+              }
+              case 'swing':
+                rotation += Math.sin(pIn * Math.PI * 5) * (1 - pIn) * 0.5;
+                scaleMult *= (0.6 + 0.4 * easeOut);
+                alpha *= Math.min(1, pIn * 4);
+                break;
               case 'slide_up': offsetY += (1 - easeOut) * h * 0.14; alpha *= easeOut; break;
               case 'slide_left': offsetX += (1 - easeOut) * w * 0.18; alpha *= easeOut; break;
               case 'slide_right': offsetX -= (1 - easeOut) * w * 0.18; alpha *= easeOut; break;
@@ -4109,12 +5116,19 @@
           if (wStyle === 'cursive_smooth') {
             ctx.transform(1, 0, -0.14, 1, 0, 0);
           }
-          ctx.scale(scaleMult, scaleMult);
+          ctx.scale(scaleMult * scaleXMult, scaleMult);
           ctx.translate(-compiled.metrics.width * 0.5, -compiled.metrics.height * 0.5);
+          if (revealFrac !== null && revealFrac < 1) {
+            ctx.beginPath();
+            ctx.rect(-24, -40, compiled.metrics.width * revealFrac + 24, compiled.metrics.height + 80);
+            ctx.clip();
+          }
 
           if (clip.kind === 'image') {
             const img = this.imageCache.get(clip.id);
             if (img) {
+              ctx.imageSmoothingEnabled = true;
+              ctx.imageSmoothingQuality = 'high';
               ctx.drawImage(img, 0, 0, compiled.metrics.width, compiled.metrics.height);
             }
             ctx.restore();
@@ -4128,6 +5142,11 @@
           ctx.lineJoin = 'round';
           const strokeWidth = Math.max(3.2, 4.6 * clip.scale);
           ctx.lineWidth = strokeWidth;
+          let typingLimit = null;
+          if (typingProgress !== null && typingProgress < 1) {
+            const nU = compiled.glyphUnits ? compiled.glyphUnits.length : 0;
+            if (nU > 0) typingLimit = Math.min(nU, Math.floor(typingProgress * (nU + 1)));
+          }
 
           if (wStyle === 'chalk_sweep') {
             const clipWidth = compiled.metrics.width * drawProgress;
@@ -4170,10 +5189,20 @@
             for (let i = 0; i < infos.length; i++) {
               const st = infos[i];
               if (st.startDist >= targetDist) break;
+              if (typingLimit !== null && st.unitIndex >= typingLimit) continue;
 
               ctx.strokeStyle = getUnitStrokeColor(st.unitIndex);
+              if (st.style) {
+                ctx.strokeStyle = symColors[st.unitIndex] || st.style.stroke || clip.color;
+                ctx.lineWidth = st.style.width;
+                ctx.setLineDash(st.style.dash && st.style.dash.length ? st.style.dash : []);
+              }
 
               if (st.endDist <= targetDist) {
+                if (st.style && st.style.fill) {
+                  ctx.fillStyle = symColors[st.unitIndex] || st.style.fill;
+                  ctx.fill(st.path2d);
+                }
                 ctx.stroke(st.path2d);
                 if (showTip && i === infos.length - 1) {
                   const lastPt = st.pts[st.pts.length - 1];
@@ -4227,6 +5256,38 @@
             }
           }
 
+          if (typingLimit !== null && clip.kind !== 'drawing' && clip.kind !== 'shape' && Math.floor(localT * 4) % 2 === 0) {
+            if (!compiled._unitRight) {
+              const ur = [];
+              for (const si of compiled.strokeInfos) {
+                for (const pt of si.pts) ur[si.unitIndex] = Math.max(ur[si.unitIndex] === undefined ? -1e9 : ur[si.unitIndex], pt.x);
+              }
+              compiled._unitRight = ur;
+            }
+            let curX = 0;
+            for (let u = typingLimit - 1; u >= 0; u--) { if (compiled._unitRight[u] !== undefined) { curX = compiled._unitRight[u]; break; } }
+            ctx.setLineDash([]);
+            ctx.strokeStyle = clip.color;
+            ctx.beginPath();
+            ctx.moveTo(curX + 10, compiled.metrics.height * 0.16);
+            ctx.lineTo(curX + 10, compiled.metrics.height * 0.84);
+            ctx.stroke();
+          }
+          if (burstP !== null && burstP < 1) {
+            const bw = compiled.metrics.width, bh = compiled.metrics.height;
+            const bR = Math.max(bw, bh) * (0.42 + 0.55 * burstP);
+            ctx.globalAlpha = Math.max(0, alpha) * (1 - burstP);
+            ctx.setLineDash([]);
+            ctx.strokeStyle = clip.color;
+            ctx.lineWidth = strokeWidth;
+            for (let k = 0; k < 14; k++) {
+              const ang = (k / 14) * Math.PI * 2;
+              ctx.beginPath();
+              ctx.moveTo(bw / 2 + Math.cos(ang) * bR * 0.72, bh / 2 + Math.sin(ang) * bR * 0.72 * 0.7);
+              ctx.lineTo(bw / 2 + Math.cos(ang) * bR, bh / 2 + Math.sin(ang) * bR * 0.7);
+              ctx.stroke();
+            }
+          }
           ctx.restore();
         }
 
@@ -4371,7 +5432,7 @@
               if (hitClip.kind === 'latex') {
                 this.openLatexModal(hitClip);
                 return;
-              } else if (hitClip.kind === 'shape') {
+              } else if (hitClip.kind === 'shape' || hitClip.kind === 'drawing') {
                 this.openShapesLibraryDrawer(hitClip);
                 return;
               }
@@ -4497,7 +5558,7 @@
           e.stopPropagation();
           const clip = this.getSelectedClip();
           if (clip && clip.kind === 'latex') this.openLatexModal(clip);
-          else if (clip && clip.kind === 'shape') this.openShapesLibraryDrawer(clip);
+          else if (clip && (clip.kind === 'shape' || clip.kind === 'drawing')) this.openShapesLibraryDrawer(clip);
         });
 
         document.getElementById('handleDuplicate').addEventListener('click', (e) => {
@@ -5026,56 +6087,416 @@
 
         const parseAiScript = (merge = false) => {
           try {
-            const raw = JSON.parse(document.getElementById('aiJsonInput').value);
-            const list = Array.isArray(raw) ? raw : (raw.scenes || raw.clips || []);
-            if (!list.length) throw new Error('Lista de cenas vazia');
-            if (raw.aspectRatio && this.aspectConfigs[raw.aspectRatio]) {
-              this.setAspectRatio(raw.aspectRatio);
+            const rawAiText = document.getElementById('aiJsonInput').value;
+            const extractSvgScript = (text) => {
+              const out = [];
+              const re = /(?:<!--([\s\S]*?)-->\s*)?(<svg[\s\S]*?<\/svg>)/gi;
+              const numKeys = { start: 'start', inicio: 'start', 'início': 'start', t: 'start', duration: 'duration', duracao: 'duration', 'duração': 'duration', dur: 'duration', x: 'x', y: 'y', width: 'width', largura: 'width', w: 'width', height: 'height', altura: 'height', h: 'height', scale: 'scale', escala: 'scale', pencil: 'pencil', lapis: 'pencil', 'lápis': 'pencil' };
+              const applyDirectives = (item, str) => {
+                const dre = /([A-Za-zÀ-ÿ]+)\s*[=:]\s*("[^"]*"|[^\s,;]+)/g;
+                let d;
+                while ((d = dre.exec(str))) {
+                  const k = numKeys[d[1].toLowerCase()];
+                  if (!k) continue;
+                  const v = parseFloat(String(d[2]).replace(/"/g, '').replace(',', '.'));
+                  if (Number.isFinite(v)) { item[k] = v; item._hasDirective = true; }
+                }
+              };
+              let m;
+              while ((m = re.exec(text))) {
+                const item = { type: 'drawing', svg: m[2] };
+                applyDirectives(item, m[1] || '');
+                const openTag = (/^<svg[^>]*>/i.exec(m[2]) || [''])[0];
+                const dataAttrs = [...openTag.matchAll(/data-([A-Za-zÀ-ÿ]+)\s*=\s*"([^"]*)"/g)].map(a => a[1] + '=' + a[2]).join(' ');
+                applyDirectives(item, dataAttrs);
+                out.push(item);
+              }
+              return out;
+            };
+            const aiTextNoFence = rawAiText.replace(/^\s*```[a-zA-Z]*\s*/, '').trim();
+            let svgScriptItems = null;
+            if (!/^[\[{]/.test(aiTextNoFence) && /<svg\b/i.test(aiTextNoFence)) {
+              const found = extractSvgScript(aiTextNoFence);
+              if (found.length >= 2 || (found.length === 1 && found[0]._hasDirective)) svgScriptItems = found;
+            }
+            if (!svgScriptItems && /^\s*(```[a-zA-Z]*\s*)?(<\?xml|<svg)/i.test(rawAiText)) {
+              this.editingShapeClipId = null;
+              const r = this.createDrawingFromSvg(rawAiText);
+              aiModal.classList.add('hidden');
+              this.showToast(`Desenho adicionado (${r.parts} partes)`);
+              return;
+            }
+            const parseTolerant = (text) => {
+              let t = String(text || '').trim();
+              t = t.replace(/^```[a-zA-Z]*\s*/, '').replace(/```\s*$/, '').trim();
+              const hasCtrl = (v) => {
+                if (typeof v === 'string') return /[\f\b\t\r\v]/.test(v);
+                if (Array.isArray(v)) return v.some(hasCtrl);
+                if (v && typeof v === 'object') return Object.values(v).some(hasCtrl);
+                return false;
+              };
+              try {
+                const strict = JSON.parse(t);
+                if (!hasCtrl(strict)) return strict;
+              } catch (e) { /* tenta modo tolerante */ }
+              const iA = t.search(/[\[{]/);
+              const iB = Math.max(t.lastIndexOf(']'), t.lastIndexOf('}'));
+              if (iA === -1 || iB <= iA) throw new Error('não encontrei um JSON válido');
+              t = t.slice(iA, iB + 1);
+              t = t.replace(/[\r\n\t]+/g, ' ');
+              t = t.replace(/\\\\|\\(?!["\/]|u[0-9a-fA-F]{4})/g, (m) => (m === '\\\\' ? m : '\\\\'));
+              t = t.replace(/,\s*([}\]])/g, '$1');
+              return JSON.parse(t);
+            };
+            const raw = svgScriptItems || parseTolerant(document.getElementById('aiJsonInput').value);
+            const list = Array.isArray(raw) ? raw : (raw.scenes || raw.clips || raw.cenas || raw.items || raw.timeline || []);
+            if (!Array.isArray(list) || !list.length) throw new Error('Lista de cenas vazia');
+            const wantedAspect = raw.aspectRatio || raw.aspect;
+            if (wantedAspect && this.aspectConfigs[wantedAspect]) {
+              this.setAspectRatio(wantedAspect);
+            }
+            if (!merge && !Array.isArray(raw)) {
+              if (typeof raw.bgColor === 'string' && /^#[0-9a-fA-F]{6}$/.test(raw.bgColor)) {
+                this.state.boardBg = raw.bgColor;
+                const bgPicker = document.getElementById('boardCustomBgPicker');
+                if (bgPicker) bgPicker.value = raw.bgColor;
+              }
+              const gridMap = { square: 'fine', grid: 'fine', fine: 'fine', dots: 'dots', cross: 'cross', lined: 'lined', cartesian: 'cartesian', none: 'none' };
+              const gs = gridMap[String(raw.gridPattern || '').toLowerCase()];
+              if (gs) { const gb = document.querySelector(`[data-grid-style="${gs}"]`); if (gb) gb.click(); else this.state.gridStyle = gs; }
             }
 
             const mergeOffset = merge ? this.getTotalDuration() : 0;
             let cursor = mergeOffset;
-            const imported = list.map((item, i) => {
-              const track = item.track === 'overlay' ? 'overlay' : 'main';
-              const dur = Number(item.duration) || 3.5;
-              const start = track === 'overlay' ? mergeOffset + (Number(item.start) || 0) : cursor;
-              if (track === 'main') cursor += dur;
+            const defaultedY = new Set();
+            const uid = Date.now();
+            // ---- Adaptador do formato externo (startTime / trackId / type / pixels / pointer) ----
+            let badSvgCount = 0;
+            const trackOrder = [];
+            const isExternalItem = (it) => it && (it.startTime !== undefined || it.trackId !== undefined || it.type !== undefined || it.gestureType !== undefined || it.svg !== undefined);
+            const matchClose = (t, i) => {
+              let d = 0;
+              for (let k = i; k < t.length; k++) {
+                if ('([{'.includes(t[k])) d++;
+                else if (')]}'.includes(t[k])) { d--; if (d === 0) return k; }
+              }
+              return -1;
+            };
+            const matchOpen = (t, i) => {
+              let d = 0;
+              for (let k = i; k >= 0; k--) {
+                if (')]}'.includes(t[k])) d++;
+                else if ('([{'.includes(t[k])) { d--; if (d === 0) return k; }
+              }
+              return -1;
+            };
+            const stripWrap = (t) => {
+              const x = t.trim();
+              if ((x[0] === '(' || x[0] === '[') && matchClose(x, 0) === x.length - 1) return x.slice(1, -1).trim();
+              return x;
+            };
+            const toLatexExt = (src) => {
+              let t = String(src);
+              // 1) raízes: √24, √(…), √[…]
+              let out = '';
+              for (let i = 0; i < t.length; i++) {
+                if (t[i] === '√') {
+                  let j = i + 1;
+                  while (t[j] === ' ') j++;
+                  if (t[j] === '(' || t[j] === '[') {
+                    const e = matchClose(t, j);
+                    if (e > 0) { out += '\\sqrt{' + toLatexExt(t.slice(j + 1, e)) + '}'; i = e; continue; }
+                  }
+                  const m = /^[0-9A-Za-z.,]+/.exec(t.slice(j));
+                  if (m) { out += '\\sqrt{' + m[0] + '}'; i = j + m[0].length - 1; continue; }
+                }
+                out += t[i];
+              }
+              t = out;
+              // 2) frações: A / B
+              let guard = 0;
+              while (guard++ < 40) {
+                let depth = 0, slash = -1;
+                for (let i = 0; i < t.length; i++) {
+                  if (t[i] === '{') depth++;
+                  else if (t[i] === '}') depth--;
+                  else if (t[i] === '/' && depth === 0) { slash = i; break; }
+                }
+                if (slash === -1) break;
+                let e = slash - 1;
+                while (e >= 0 && t[e] === ' ') e--;
+                let k = e + 1;
+                if (e >= 0) {
+                  k = e;
+                  if (')]}'.includes(t[e])) { const o = matchOpen(t, e); k = o >= 0 ? o : e; }
+                  else { while (k > 0 && /[A-Za-z0-9\\.,]/.test(t[k - 1])) k--; if (/[A-Za-z0-9\\.,]/.test(t[k]) === false) k = e; }
+                  while (k > 0) {
+                    const c = t[k - 1];
+                    if (/[A-Za-z0-9\\.,]/.test(c)) k--;
+                    else if (')]}'.includes(c)) { const o = matchOpen(t, k - 1); if (o < 0) break; k = o; }
+                    else break;
+                  }
+                }
+                let s0 = slash + 1;
+                while (t[s0] === ' ') s0++;
+                let r = s0;
+                while (r < t.length) {
+                  const c = t[r];
+                  if (/[A-Za-z0-9\\.,]/.test(c)) r++;
+                  else if ('([{'.includes(c)) { const cl = matchClose(t, r); if (cl < 0) break; r = cl + 1; }
+                  else break;
+                }
+                const num = stripWrap(t.slice(k, e + 1));
+                const den = stripWrap(t.slice(s0, r));
+                t = t.slice(0, k) + '\\frac{' + num + '}{' + den + '}' + t.slice(r);
+              }
+              // 3) símbolos
+              t = t.replace(/≠/g, '\\neq ').replace(/±/g, '\\pm ').replace(/≤/g, '\\leq ').replace(/≥/g, '\\geq ').replace(/≈/g, '\\approx ');
+              t = t.replace(/(?<=[0-9)\]}])\s+x\s+(?=[0-9(\[\\A-Za-z])/g, ' \\times ');
+              return t.replace(/\s{2,}/g, ' ').trim();
+            };
+            const normalizeExternal = (it) => {
+              if (!isExternalItem(it)) return { ...it };
+              const cfg = this.aspectConfigs[this.state.aspectRatio] || { w: 1280, h: 720 };
+              const nx = (v, ref) => (v === undefined || v === null || v === '') ? undefined : (Number(v) > 1.5 ? Number(v) / ref : Number(v));
+              const o = { ...it };
+              o.start = it.startTime !== undefined ? it.startTime : it.start;
+              o.x = nx(it.x, cfg.w);
+              o.y = nx(it.y, cfg.h);
+              const tid = it.trackId !== undefined ? String(it.trackId) : 'default';
+              if (!trackOrder.includes(tid)) trackOrder.push(tid);
+              o._lane = trackOrder.indexOf(tid);
+              o.track = 'main';
+              const dur = Number(it.duration) > 0 ? Number(it.duration) : 3.5;
+              const wsr = Number(it.writeSpeedRatio);
+              if (wsr > 0) o._penDur = Math.max(0.4, Number((dur * wsr).toFixed(2)));
+              const font = String(it.font || '');
+              o.writingStyle = /technical|block/.test(font) ? 'letter_by_letter' : (/cursive|calligraph/.test(font) ? 'cursive_smooth' : 'continuous');
+              if (String(it.type) === 'pointer' || it.gestureType) {
+                const g = String(it.gestureType || 'underline');
+                const wpx = Math.max(10, Number(it.width) || 300), hpx = Math.max(6, Number(it.height) || 20);
+                const sw = Number(it.strokeWidth) || 3;
+                const col = it.color || '#38bdf8';
+                const a = `fill="none" stroke="${col}" stroke-width="${sw}"`;
+                let inner;
+                if (/circle|ellipse|oval/.test(g)) {
+                  inner = `<ellipse cx="${wpx / 2}" cy="${hpx / 2}" rx="${Math.max(2, wpx / 2 - sw)}" ry="${Math.max(2, hpx / 2 - sw)}" ${a}/>`;
+                } else if (/rect|box|callout/.test(g)) {
+                  inner = `<rect x="${sw}" y="${sw}" width="${Math.max(2, wpx - 2 * sw)}" height="${Math.max(2, hpx - 2 * sw)}" rx="${Math.min(14, hpx / 4)}" ${a}/>`;
+                } else if (/wave/.test(g)) {
+                  const amp = Math.max(3, hpx * 0.4), seg = Math.max(12, hpx * 1.6);
+                  const n = Math.max(1, Math.floor((wpx - 2 * sw) / seg));
+                  let d = `M${sw} ${hpx / 2}`;
+                  for (let k = 0; k < n; k++) d += k === 0 ? ` q${seg / 4} ${-amp} ${seg / 2} 0` : ` t${seg / 2} 0`;
+                  inner = `<path d="${d}" ${a}/>`;
+                } else if (/arrow/.test(g)) {
+                  inner = `<path d="M${sw} ${hpx / 2} H${wpx - sw} M${wpx - sw - 14} ${hpx / 2 - 10} L${wpx - sw} ${hpx / 2} L${wpx - sw - 14} ${hpx / 2 + 10}" ${a}/>`;
+                } else {
+                  inner = `<path d="M${sw} ${hpx / 2} H${wpx - sw}" ${a}/>`;
+                }
+                o.kind = 'drawing';
+                o.drawing = { svg: `<svg viewBox="0 0 ${wpx} ${hpx}">${inner}</svg>` };
+                o.drawW = wpx;
+                o.drawH = hpx;
+                o.latex = '';
+                o.scale = 1;
+                return o;
+              }
+              if (String(it.type) === 'drawing' || String(it.type) === 'svg' || it.svg !== undefined) {
+                const key = String(it.drawing || it.name || it.id || '');
+                const lib = (typeof it.drawing === 'string' || it.name) ? DRAWING_LIBRARY.find(d => d.id === key) : null;
+                const svgText = it.svg || (lib && lib.svg) || (it.drawing && it.drawing.svg) || '';
+                if (!svgText) { badSvgCount++; return { ...o, latex: '', _skip: true }; }
+                const frac = (v, ref) => { const n = Number(v); return n > 0 ? (n <= 1.5 ? n * ref : n) : 0; };
+                let wpx = frac(it.width, cfg.w) || (lib ? lib.w : 0), hpx = frac(it.height, cfg.h) || (lib ? lib.h : 0);
+                try {
+                  const P = SvgDrawingKit.parse(svgText);
+                  if (!P.items.length) throw new Error('sem formas');
+                  const asp = P.vw / P.vh;
+                  if (!wpx && !hpx) {
+                    const bw = cfg.w * 0.8, bh = cfg.h * 0.8;
+                    if (bw / bh > asp) { hpx = bh; wpx = bh * asp; } else { wpx = bw; hpx = bw / asp; }
+                  }
+                  if (!wpx) wpx = hpx * asp;
+                  if (!hpx) hpx = wpx / asp;
+                } catch (e) { badSvgCount++; return { ...o, latex: '', _skip: true }; }
+                wpx = Math.round(wpx); hpx = Math.round(hpx);
+                let penEst = 3;
+                try {
+                  const probe = this.compileDrawing({ id: '__imp', kind: 'drawing', scale: 1, drawW: wpx, drawH: hpx, drawing: { svg: svgText }, color: '#ffffff' });
+                  penEst = Math.min(8, Math.max(1.5, probe.totalLen / (420 * (cfg.w / 1280))));
+                } catch (e) { /* mantém estimativa */ }
+                const userPen = Number(it.pencil);
+                if (userPen > 0) o._penDur = userPen;
+                else if (!(Number(it.writeSpeedRatio) > 0)) o._penDur = Number(penEst.toFixed(2));
+                const hasDur = [it.duration, it.duracao, it['duração'], it.dur].some(v => Number(v) > 0) || (it.end !== undefined || it.fim !== undefined);
+                if (!hasDur) o.duration = Number(((o._penDur || penEst) + 1.5).toFixed(2));
+                o.kind = 'drawing';
+                o.drawing = { svg: svgText };
+                o.drawW = wpx;
+                o.drawH = hpx;
+                o.latex = lib ? lib.label : (it.label || '');
+                o.scale = Number(it.scale) || 1;
+                return o;
+              }
+              const isMath = String(it.type) === 'latex';
+              let txt = String(it.text !== undefined ? it.text : (it.latex || ''));
+              if (isMath) txt = toLatexExt(txt);
+              o.latex = txt;
+              o.text = undefined;
+              let sc = (Number(it.fontSize) || 68) / 68;
+              try {
+                const c = this.mathEngine.compile(txt, 68 * sc, this.state.defaultLetterSpacing !== undefined ? this.state.defaultLetterSpacing : 0.16);
+                const maxW = cfg.w * 0.92;
+                if (c && c.metrics && c.metrics.width > maxW) sc = sc * (maxW / c.metrics.width);
+              } catch (e) { /* mantém escala */ }
+              o.scale = Number(sc.toFixed(3));
+              return o;
+            };
 
-              return {
-                id: 'ai-' + Date.now() + '-' + i,
+            const imported = list.filter(it => it && typeof it === 'object').map((rawItem, i) => {
+              const item = normalizeExternal(rawItem);
+              if (item._skip) return null;
+              const pick = (...keys) => { for (const k of keys) { if (item[k] !== undefined && item[k] !== null && item[k] !== '') return item[k]; } return undefined; };
+              item.latex = pick('latex', 'formula', 'fórmula', 'text', 'texto', 'content', 'conteudo', 'conteúdo');
+              item.start = pick('start', 'inicio', 'início', 't');
+              const dRaw = pick('duration', 'duracao', 'duração', 'dur');
+              const endRaw = pick('end', 'fim');
+              item.duration = dRaw !== undefined ? dRaw : ((endRaw !== undefined && item.start !== undefined) ? Number(endRaw) - Number(item.start) : undefined);
+              item.color = pick('color', 'cor');
+              const tr = String(pick('track', 'camada', 'faixa') || '').toLowerCase();
+              item.track = ['overlay', 'sobreposicao', 'sobreposição', 'texto', 'text'].includes(tr) ? 'overlay' : 'main';
+              const isProjectClip = item && item.animIn && typeof item.animIn === 'object';
+              const track = item.track === 'overlay' ? 'overlay' : 'main';
+              const dur = Number(item.duration) > 0 ? Number(item.duration) : 3.5;
+              const hasStart = item.start !== undefined && item.start !== null && item.start !== '' && Number.isFinite(Number(item.start));
+              let start;
+              if (hasStart) {
+                start = mergeOffset + Number(item.start);
+                if (track === 'main') cursor = Math.max(cursor, start + dur);
+              } else if (track === 'overlay') {
+                start = mergeOffset;
+              } else {
+                start = cursor;
+                cursor += dur;
+              }
+              start = Number(Math.max(0, start).toFixed(2));
+              const id = 'ai-' + uid + '-' + i;
+              const hasY = item.y !== undefined && item.y !== null && Number.isFinite(Number(item.y));
+              if (!hasY) defaultedY.add(id);
+
+              const base = {
+                id,
                 kind: 'latex',
                 track,
-                lane: 0,
+                lane: item._lane || 0,
                 start,
                 duration: dur,
                 latex: item.latex || item.text || 'x = 1',
                 color: item.color || (track === 'overlay' ? '#38bdf8' : '#ffffff'),
-                symbolColors: {},
-                x: Number(item.x) || 0.5,
-                y: Number(item.y) || (track === 'overlay' ? 0.22 : 0.54),
+                symbolColors: item.symbolColors && typeof item.symbolColors === 'object' ? item.symbolColors : {},
+                x: Number.isFinite(Number(item.x)) && item.x !== null && item.x !== '' ? Number(item.x) : 0.5,
+                y: hasY ? Number(item.y) : (track === 'overlay' ? 0.22 : 0.54),
                 scale: Number(item.scale) || (track === 'overlay' ? 0.7 : 1.0),
-                opacity: 1.0,
-                keyframes: [],
-                letterSpacing: this.state.defaultLetterSpacing,
+                opacity: item.opacity !== undefined ? Number(item.opacity) : 1.0,
+                keyframes: Array.isArray(item.keyframes) ? item.keyframes : [],
+                letterSpacing: item.letterSpacing !== undefined ? Number(item.letterSpacing) : this.state.defaultLetterSpacing,
                 writeWithPencil: item.writeWithPencil !== false,
-                writingStyle: item.style || 'continuous',
-                animIn: { id: 'pencil', label: 'Escrita Lápis', duration: Math.min(2.8, dur * 0.7) },
+                writingStyle: item.writingStyle || item.style || 'continuous',
+                animIn: { id: 'pencil', label: 'Escrita Lápis', duration: item._penDur ? Math.min(item._penDur, dur) : Math.min(2.8, dur * 0.7) },
                 animOut: { id: 'none', label: 'Nenhum', duration: 0.5 },
                 animCombo: { id: 'none', label: 'Nenhum', duration: 1.0 },
                 animLoop: { id: 'none', label: 'Nenhum', duration: 1.2 },
                 transitionAfter: 'none'
               };
-            });
+              if (isProjectClip) {
+                ['animIn', 'animOut', 'animCombo', 'animLoop'].forEach(k => {
+                  if (item[k] && typeof item[k] === 'object' && item[k].id) base[k] = { ...base[k], ...item[k] };
+                });
+                if (item.transitionAfter) base.transitionAfter = item.transitionAfter;
+              }
+              if (item.kind === 'drawing' && item.drawing && item.drawing.svg) {
+                base.kind = 'drawing';
+                base.drawing = { svg: String(item.drawing.svg) };
+                base.drawW = Number(item.drawW) || 260;
+                base.drawH = Number(item.drawH) || 200;
+                base.latex = item.latex || '';
+              }
+              if (item.kind === 'shape' && item.shapeType) {
+                base.kind = 'shape';
+                base.shapeType = item.shapeType;
+                base.latex = item.latex || '';
+              }
+              const animAliases = {
+                digitando: 'typing', digitar: 'typing', typing: 'typing', maquina: 'typing', 'máquina': 'typing',
+                estouro: 'burst', explosao: 'burst', 'explosão': 'burst', burst: 'burst',
+                giro: 'spin', girar: 'spin', spin: 'spin', virar: 'flip', flip: 'flip',
+                queda: 'drop', cair: 'drop', drop: 'drop', varredura: 'wipe', revelar: 'wipe', wipe: 'wipe',
+                tremor: 'glitch', glitch: 'glitch', balanco: 'swing', 'balanço': 'swing', swing: 'swing',
+                pop: 'pop', elastico: 'pop', 'elástico': 'pop', zoom: 'zoom_in_1', aproximar: 'zoom_in_2',
+                fade: 'fade_in', esmaecer: 'fade_in', subir: 'slide_up',
+                lapis: 'pencil', 'lápis': 'pencil', pencil: 'pencil', traco: 'stroke', 'traço': 'stroke', stroke: 'stroke',
+                nenhuma: 'none', nenhum: 'none', none: 'none'
+              };
+              const animKey = String(item.anim || item.animacao || item['animação'] || item.entrada || '').toLowerCase().trim();
+              if (animKey) {
+                const entIds = this.getAnimationCatalog().entrada;
+                const aid = animAliases[animKey] || (entIds.some(a => a.id === animKey) ? animKey : null);
+                if (aid) {
+                  const label = (entIds.find(a => a.id === aid) || { label: aid }).label;
+                  const txtLen = String(base.latex || '').length;
+                  const defDur = { typing: Math.min(3, Math.max(0.8, txtLen * 0.07)), burst: 0.9, spin: 1.0, flip: 0.8, drop: 1.1, wipe: 1.2, glitch: 0.8, swing: 1.0, pop: 0.8 }[aid] || 0.8;
+                  const reqDur = Number(item.animDuration || item.animDuracao || item.anim_duration);
+                  const useDur = reqDur > 0 ? reqDur : defDur;
+                  base.animIn = { id: aid, label, duration: aid === 'none' ? 0 : Number(Math.min(useDur, dur * 0.85).toFixed(2)) };
+                  base.writeWithPencil = (aid === 'pencil');
+                }
+              }
+              return base;
+            }).filter(c => c && !(c.kind === 'image'));
 
             this.state.clips = merge ? [...this.state.clips, ...imported] : imported;
             this.state.selectedClipId = imported[0]?.id || null;
             if (!merge) this.state.currentTime = 0;
             this.compiledCache.clear();
+            this.resolveMainLanes();
+            this.resolveNonOverlappingLanes();
+            const mainImported = imported.filter(c => c.track === 'main');
+            const mainLaneN = mainImported.reduce((m, c) => Math.max(m, c.lane + 1), 1);
+            imported.forEach(c => {
+              if (!defaultedY.has(c.id)) return;
+              c.y = c.track === 'main'
+                ? (mainLaneN > 1 ? Number((0.32 + c.lane * (0.55 / (mainLaneN - 1))).toFixed(3)) : 0.54)
+                : Math.min(0.9, 0.22 + c.lane * 0.12);
+              if (c.kind === 'drawing' && c.track === 'main' && mainLaneN === 1) c.y = 0.5;
+            });
+            const importedIds = new Set(imported.map(c => c.id));
+            const penQueue = this.state.clips
+              .filter(c => c.animIn && c.animIn.id === 'pencil' && c.writeWithPencil && Number(c.animIn.duration) > 0 && c.kind !== 'image')
+              .sort((a, b) => (a.start - b.start) || (a.y - b.y));
+            let penCursor = 0;
+            for (const pc of penQueue) {
+              const effStart = Math.max(pc.start, penCursor);
+              if (!importedIds.has(pc.id)) { penCursor = effStart + Math.max(0.1, pc.animIn.duration); continue; }
+              const avail = (pc.start + pc.duration) - effStart - 0.25;
+              if (avail < 0.5) {
+                pc.writeWithPencil = false;
+                if (pc.kind === 'latex') {
+                  pc.animIn = { id: 'typing', label: 'Digitando', duration: Number(Math.min(2.0, Math.max(0.8, String(pc.latex || '').length * 0.06), pc.duration * 0.6).toFixed(2)) };
+                } else {
+                  pc.animIn = { id: 'wipe', label: 'Varredura', duration: Number(Math.min(1.2, pc.duration * 0.4).toFixed(2)) };
+                }
+              } else {
+                pc.animIn.duration = Number(Math.min(pc.animIn.duration, avail).toFixed(2));
+                penCursor = effStart + pc.animIn.duration;
+              }
+            }
+            this.dirtyOrder = true;
             this.saveSnapshot();
             this.rebuildTimelineDOM();
             this.renderBottomToolbar();
             aiModal.classList.add('hidden');
-            this.showToast(`${imported.length} cenas importadas!`);
+            this.showToast(`${imported.length} cenas importadas!` + (badSvgCount ? ` (${badSvgCount} SVG inválido${badSvgCount > 1 ? 's' : ''} ignorado${badSvgCount > 1 ? 's' : ''})` : ''));
           } catch (err) {
             this.showToast('Erro no JSON: ' + err.message);
           }
@@ -5241,9 +6662,16 @@
         const dt = Math.min(0.05, (timestamp - this.lastFrameTimestamp) / 1000);
         this.lastFrameTimestamp = timestamp;
 
+        // Otimização: parado e sem interação, redesenha só a ~4 quadros por segundo
+        const nowMs = performance.now();
+        if (!this.state.isPlaying && (nowMs - this._lastInputTs) > 1500 && (nowMs - this._lastRenderTs) < 250) {
+          requestAnimationFrame((ts) => this.loop(ts));
+          return;
+        }
+
+        let total = this.getTotalDuration();
         if (this.state.isPlaying) {
           this.state.currentTime += dt;
-          const total = this.getTotalDuration();
           if (this.state.currentTime >= total) {
             this.state.currentTime = total;
             this.state.isPlaying = false;
@@ -5253,10 +6681,17 @@
           this.syncTimelineScrollToTime(this.state.currentTime);
         }
 
-        document.getElementById('timeCurrentDisplay').textContent = this.formatTime(this.state.currentTime);
-        document.getElementById('timeTotalDisplay').textContent = this.formatTime(this.getTotalDuration());
+        if (!this._timeCurEl) {
+          this._timeCurEl = document.getElementById('timeCurrentDisplay');
+          this._timeTotEl = document.getElementById('timeTotalDisplay');
+        }
+        const curTxt = this.formatTime(this.state.currentTime);
+        if (curTxt !== this._timeCurTxt) { this._timeCurTxt = curTxt; this._timeCurEl.textContent = curTxt; }
+        const totTxt = this.formatTime(total);
+        if (totTxt !== this._timeTotTxt) { this._timeTotTxt = totTxt; this._timeTotEl.textContent = totTxt; }
 
         this.renderStageFrame();
+        this._lastRenderTs = nowMs;
         requestAnimationFrame((ts) => this.loop(ts));
       }
 
@@ -5273,9 +6708,10 @@
     });
   </script>
   <script>
-    if ('serviceWorker' in navigator) {
-      window.addEventListener('load', () => {
-        navigator.serviceWorker.register('./sw.js').catch(() => {});
+    // Instalação como aplicativo (PWA): registra o service worker quando o site é servido por http(s)
+    if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol)) {
+      window.addEventListener('load', function () {
+        navigator.serviceWorker.register('sw.js').catch(function () { /* sem service worker, o site continua funcionando */ });
       });
     }
   </script>
