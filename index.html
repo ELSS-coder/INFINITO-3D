@@ -6148,8 +6148,61 @@
               t = t.replace(/,\s*([}\]])/g, '$1');
               return JSON.parse(t);
             };
+            const START_KEYS = ['start', 'startTime', 'start_time', 'startMs', 'start_ms', 'inicio', 'início', 'begin', 'at', 'from', 'time', 'tempo', 'timestamp', 'appear', 'appearAt', 'appear_at', 'aparece', 'entra', 't'];
+            const DUR_KEYS = ['duration', 'durationMs', 'duration_ms', 'duracao', 'duração', 'dur', 'length', 'seconds', 'secs', 'tempo_total'];
+            const END_KEYS = ['end', 'endTime', 'end_time', 'endMs', 'end_ms', 'fim', 'until', 'to', 'stop', 'sai', 'saida', 'saída'];
+            const parseTimeValue = (v) => {
+              if (typeof v === 'number') return Number.isFinite(v) ? v : undefined;
+              if (typeof v !== 'string') return undefined;
+              const t = v.trim().toLowerCase().replace(',', '.');
+              if (!t) return undefined;
+              let m;
+              if ((m = /^(\d+):(\d{1,2}):(\d{1,2}(?:\.\d+)?)$/.exec(t))) return Number(m[1]) * 3600 + Number(m[2]) * 60 + parseFloat(m[3]);
+              if ((m = /^(\d+):(\d{1,2}(?:\.\d+)?)$/.exec(t))) return Number(m[1]) * 60 + parseFloat(m[2]);
+              if ((m = /^(\d+(?:\.\d+)?)\s*ms$/.exec(t))) return parseFloat(m[1]) / 1000;
+              if ((m = /^(\d+)\s*(?:m|min)\s*(\d+(?:\.\d+)?)?\s*s?$/.exec(t))) return Number(m[1]) * 60 + (m[2] ? parseFloat(m[2]) : 0);
+              if ((m = /^(\d+(?:\.\d+)?)\s*(?:s|seg|sec|segundos?)?$/.exec(t))) return parseFloat(m[1]);
+              return undefined;
+            };
+            const readTime = (obj, keys) => {
+              for (const k of keys) {
+                const v = obj[k];
+                if (v === undefined || v === null || v === '') continue;
+                let sec = parseTimeValue(v);
+                if (sec === undefined) continue;
+                if (/ms$/i.test(k) && typeof v === 'number') sec = sec / 1000;
+                return sec;
+              }
+              return undefined;
+            };
+            let noStartCount = 0;
             const raw = svgScriptItems || parseTolerant(document.getElementById('aiJsonInput').value);
-            const list = Array.isArray(raw) ? raw : (raw.scenes || raw.clips || raw.cenas || raw.items || raw.timeline || []);
+            const list0 = Array.isArray(raw) ? raw : (raw.scenes || raw.clips || raw.cenas || raw.items || raw.timeline || raw.camadas || raw.layers || raw.tracks || raw.trilhas || raw.elements || raw.elementos || raw.itens || []);
+            const childKeys = ['clips', 'items', 'elements', 'elementos', 'itens', 'scenes', 'cenas', 'children'];
+            const list = [];
+            (Array.isArray(list0) ? list0 : []).forEach((entry, idx) => {
+              if (entry && typeof entry === 'object') {
+                const ck = childKeys.find(k => Array.isArray(entry[k]));
+                if (ck && !('latex' in entry) && !('svg' in entry) && !('text' in entry)) {
+                  const lname = String(entry.name || entry.nome || entry.id || entry.layer || entry.camada || entry.type || '').toLowerCase();
+                  const s0 = readTime(entry, START_KEYS);
+                  entry[ck].forEach(ch => {
+                    if (!ch || typeof ch !== 'object') return;
+                    const c2 = { ...ch };
+                    if (c2._lane === undefined) c2._lane = idx;
+                    if (c2.track === undefined && /t[ií]tulo|title|overlay|sobrepos/.test(lname)) c2.track = 'overlay';
+                    if (s0 !== undefined) {
+                      const cs = readTime(c2, START_KEYS);
+                      if (cs === undefined) c2.start = s0;
+                      else if (cs < s0 - 0.01) c2.start = s0 + cs;
+                    }
+                    list.push(c2);
+                  });
+                  return;
+                }
+              }
+              list.push(entry);
+            });
             if (!Array.isArray(list) || !list.length) throw new Error('Lista de cenas vazia');
             const wantedAspect = raw.aspectRatio || raw.aspect;
             if (wantedAspect && this.aspectConfigs[wantedAspect]) {
@@ -6260,14 +6313,14 @@
               const cfg = this.aspectConfigs[this.state.aspectRatio] || { w: 1280, h: 720 };
               const nx = (v, ref) => (v === undefined || v === null || v === '') ? undefined : (Number(v) > 1.5 ? Number(v) / ref : Number(v));
               const o = { ...it };
-              o.start = it.startTime !== undefined ? it.startTime : it.start;
+              o.start = readTime(it, START_KEYS);
               o.x = nx(it.x, cfg.w);
               o.y = nx(it.y, cfg.h);
               const tid = it.trackId !== undefined ? String(it.trackId) : 'default';
               if (!trackOrder.includes(tid)) trackOrder.push(tid);
               o._lane = trackOrder.indexOf(tid);
               o.track = 'main';
-              const dur = Number(it.duration) > 0 ? Number(it.duration) : 3.5;
+              const dur = readTime(it, DUR_KEYS) > 0 ? readTime(it, DUR_KEYS) : 3.5;
               const wsr = Number(it.writeSpeedRatio);
               if (wsr > 0) o._penDur = Math.max(0.4, Number((dur * wsr).toFixed(2)));
               const font = String(it.font || '');
@@ -6329,7 +6382,7 @@
                 const userPen = Number(it.pencil);
                 if (userPen > 0) o._penDur = userPen;
                 else if (!(Number(it.writeSpeedRatio) > 0)) o._penDur = Number(penEst.toFixed(2));
-                const hasDur = [it.duration, it.duracao, it['duração'], it.dur].some(v => Number(v) > 0) || (it.end !== undefined || it.fim !== undefined);
+                const hasDur = readTime(it, DUR_KEYS) > 0 || readTime(it, END_KEYS) > 0;
                 if (!hasDur) o.duration = Number(((o._penDur || penEst) + 1.5).toFixed(2));
                 o.kind = 'drawing';
                 o.drawing = { svg: svgText };
@@ -6359,10 +6412,10 @@
               if (item._skip) return null;
               const pick = (...keys) => { for (const k of keys) { if (item[k] !== undefined && item[k] !== null && item[k] !== '') return item[k]; } return undefined; };
               item.latex = pick('latex', 'formula', 'fórmula', 'text', 'texto', 'content', 'conteudo', 'conteúdo');
-              item.start = pick('start', 'inicio', 'início', 't');
-              const dRaw = pick('duration', 'duracao', 'duração', 'dur');
-              const endRaw = pick('end', 'fim');
-              item.duration = dRaw !== undefined ? dRaw : ((endRaw !== undefined && item.start !== undefined) ? Number(endRaw) - Number(item.start) : undefined);
+              item.start = readTime(item, START_KEYS);
+              const dRaw = readTime(item, DUR_KEYS);
+              const endRaw = readTime(item, END_KEYS);
+              item.duration = dRaw !== undefined ? dRaw : ((endRaw !== undefined && item.start !== undefined && endRaw > item.start) ? endRaw - item.start : undefined);
               item.color = pick('color', 'cor');
               const tr = String(pick('track', 'camada', 'faixa') || '').toLowerCase();
               item.track = ['overlay', 'sobreposicao', 'sobreposição', 'texto', 'text'].includes(tr) ? 'overlay' : 'main';
@@ -6370,6 +6423,7 @@
               const track = item.track === 'overlay' ? 'overlay' : 'main';
               const dur = Number(item.duration) > 0 ? Number(item.duration) : 3.5;
               const hasStart = item.start !== undefined && item.start !== null && item.start !== '' && Number.isFinite(Number(item.start));
+              if (!hasStart) noStartCount++;
               let start;
               if (hasStart) {
                 start = mergeOffset + Number(item.start);
@@ -6496,7 +6550,7 @@
             this.rebuildTimelineDOM();
             this.renderBottomToolbar();
             aiModal.classList.add('hidden');
-            this.showToast(`${imported.length} cenas importadas!` + (badSvgCount ? ` (${badSvgCount} SVG inválido${badSvgCount > 1 ? 's' : ''} ignorado${badSvgCount > 1 ? 's' : ''})` : ''));
+            this.showToast(`${imported.length} cenas importadas! Total ${this.formatTime(this.getTotalDuration())} · v5.16` + (noStartCount ? ` — ${noStartCount} sem tempo de início, colocadas em sequência` : '') + (badSvgCount ? ` (${badSvgCount} SVG inválido${badSvgCount > 1 ? 's' : ''} ignorado${badSvgCount > 1 ? 's' : ''})` : ''));
           } catch (err) {
             this.showToast('Erro no JSON: ' + err.message);
           }
